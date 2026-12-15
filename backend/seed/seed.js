@@ -31,7 +31,11 @@ const Coupon = require('../models/Coupon');
 const Review = require('../models/Review');
 const Notification = require('../models/Notification');
 const ReturnRequest = require('../models/ReturnRequest');
+const Wishlist = require('../models/Wishlist');
+const AuctionBid = require('../models/AuctionBid');
+const Offer = require('../models/Offer');
 const data = require('./data');
+const productImages = require('./productImages');
 
 const DAY = 24 * 60 * 60 * 1000;
 const daysAgo = (n) => new Date(Date.now() - n * DAY);
@@ -147,7 +151,7 @@ const run = async () => {
     console.log('Connected:', process.env.MONGO_URI.replace(/\/\/.*@/, '//***@')); // không in mật khẩu
 
     // 1. Xoá dữ liệu cũ + đồng bộ index
-    const models = [User, Category, Product, Inventory, Cart, Address, Order, OrderItem, Payment, Coupon, Review, Notification, ReturnRequest];
+    const models = [User, Category, Product, Inventory, Cart, Address, Order, OrderItem, Payment, Coupon, Review, Notification, ReturnRequest, Wishlist, AuctionBid, Offer];
     for (const m of models) {
         await m.deleteMany({});
         await m.syncIndexes();
@@ -171,11 +175,21 @@ const run = async () => {
     const catByName = Object.fromEntries(categoryDocs.map((c) => [c.name, c]));
     const colorByName = Object.fromEntries(data.categories.map((c) => [c.name, c.color]));
 
-    // 4. Products + Inventory + ảnh
+    // 4. Products + Inventory + ảnh (+ 4 đấu giá đang chạy, 1 đấu giá đã thắng cho buyer, + Best Offer)
+    const auctionConfigs = {
+        3: { startingPrice: 650, currentBid: 710, maxBidAmount: 760, buyItNowPrice: 899, daysOffset: 3, winner: buyer2, runnerUp: buyer3 },
+        8: { startingPrice: 55, currentBid: 68, maxBidAmount: 85, buyItNowPrice: 99, daysOffset: 2, winner: buyer2, runnerUp: buyer3 },
+        18: { startingPrice: 45, currentBid: 58, maxBidAmount: 65, buyItNowPrice: 79.99, daysOffset: -1, winner: buyer, runnerUp: buyer2 }, // đã kết thúc -> buyer thắng!
+        24: { startingPrice: 280, currentBid: 325, maxBidAmount: 360, buyItNowPrice: 449.99, daysOffset: 4, winner: buyer2, runnerUp: buyer3 },
+        29: { startingPrice: 380, currentBid: 415, maxBidAmount: 460, buyItNowPrice: 559, daysOffset: 5, winner: buyer2, runnerUp: buyer3 },
+    };
+    const bestOfferIndices = new Set([0, 1, 6, 7, 9, 10, 12, 13, 17, 25]);
     const products = [];
     for (const [i, [title, price, catName, description]] of data.products.entries()) {
         const slug = `p${String(i + 1).padStart(2, '0')}`;
-        const images = [0, 1].map((v) => createProductImage(`${slug}-${v + 1}.svg`, title, colorByName[catName], v));
+        const images = productImages[i] || [0, 1].map((v) => createProductImage(`${slug}-${v + 1}.svg`, title, colorByName[catName], v));
+        const auc = auctionConfigs[i];
+        const allowBestOffer = !auc && bestOfferIndices.has(i);
         const product = await Product.create({
             title,
             price,
@@ -183,11 +197,71 @@ const run = async () => {
             images,
             categoryId: catByName[catName]._id,
             sellerId: sellers[i % sellers.length]._id,
+            ...(auc
+                ? {
+                      isAuction: true,
+                      startingPrice: auc.startingPrice,
+                      currentBid: auc.currentBid,
+                      maxBidAmount: auc.maxBidAmount,
+                      buyItNowPrice: auc.buyItNowPrice,
+                      auctionEndTime: new Date(Date.now() + auc.daysOffset * DAY),
+                      highestBidder: auc.winner._id,
+                      bidCount: 2,
+                  }
+                : {}),
+            ...(allowBestOffer
+                ? {
+                      allowBestOffer: true,
+                      autoAcceptPrice: round2(price * 0.9),
+                      minOfferPrice: round2(price * 0.72),
+                  }
+                : {}),
         });
         // createdAt giảm dần -> sắp xếp "mới nhất" có ý nghĩa
         await Product.collection.updateOne({ _id: product._id }, { $set: { createdAt: new Date(Date.now() - i * 3600 * 1000) } });
         products.push(product);
     }
+    // Tạo lịch sử đặt giá mẫu cho các sản phẩm đấu giá
+    for (const idx of Object.keys(auctionConfigs)) {
+        const p = products[Number(idx)];
+        const cfg = auctionConfigs[idx];
+        await AuctionBid.insertMany([
+            { productId: p._id, userId: cfg.runnerUp._id, bidAmount: cfg.startingPrice + 10, maxBid: cfg.startingPrice + 10, isAutoBid: false, bidDate: daysAgo(2), isWinning: false, status: 'outbid' },
+            { productId: p._id, userId: cfg.winner._id, bidAmount: cfg.currentBid, maxBid: cfg.maxBidAmount, isAutoBid: true, bidDate: daysAgo(1), isWinning: true, status: 'winning' },
+        ]);
+    }
+    // Tạo đề nghị trả giá (Best Offer) mẫu cho buyer chính
+    await Offer.insertMany([
+        {
+            productId: products[1]._id,
+            buyerId: buyer._id,
+            sellerId: products[1].sellerId,
+            quantity: 1,
+            offerPrice: 710,
+            counterPrice: 737,
+            message: 'Shop có thể giảm thêm cho mình lấy trong hôm nay không?',
+            sellerReply: 'Người bán đề nghị mức giá $737.00. Bạn có thể đồng ý mua ngay hoặc huỷ để trả giá khác.',
+            status: 'countered',
+            attemptNumber: 1,
+            expiresAt: new Date(Date.now() + 96 * 60 * 60 * 1000),
+        },
+        {
+            productId: products[9]._id,
+            buyerId: buyer._id,
+            sellerId: products[9].sellerId,
+            quantity: 1,
+            offerPrice: 290,
+            message: 'Mình muốn mua áo này giá $290 nhé.',
+            sellerReply: 'Người bán đã chấp nhận mức giá bạn đề xuất. Bạn có thể thanh toán ngay!',
+            status: 'accepted',
+            attemptNumber: 1,
+        },
+    ]);
+    // Danh sách theo dõi (Wishlist) mẫu cho buyer chính
+    await Wishlist.insertMany([
+        { userId: buyer._id, productId: products[0]._id },
+        { userId: buyer._id, productId: products[8]._id },
+    ]);
     // Tồn kho: sản phẩm #3 hết hàng, #6 chỉ còn 2 cái, còn lại 10-50
     await Inventory.insertMany(
         products.map((p, i) => ({ productId: p._id, quantity: i === 2 ? 0 : i === 5 ? 2 : 10 + ((i * 7) % 41) }))

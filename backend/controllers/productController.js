@@ -35,7 +35,22 @@ const SORT_OPTIONS = {
 };
 
 // Chỉ lấy các field cần cho trang danh sách (giảm dữ liệu truyền đi)
-const LIST_FIELDS = { title: 1, price: 1, images: { $slice: 1 }, categoryId: 1, avgRating: 1, numReviews: 1, createdAt: 1 };
+const LIST_FIELDS = {
+    title: 1,
+    price: 1,
+    images: { $slice: 1 },
+    categoryId: 1,
+    avgRating: 1,
+    numReviews: 1,
+    isAuction: 1,
+    auctionEndTime: 1,
+    startingPrice: 1,
+    currentBid: 1,
+    buyItNowPrice: 1,
+    bidCount: 1,
+    allowBestOffer: 1,
+    createdAt: 1,
+};
 
 // Escape ký tự đặc biệt khi dùng keyword làm regex (tránh lỗi / ReDoS)
 const escapeRegex = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -56,6 +71,9 @@ const buildFilter = (query) => {
     if (query.category) {
         if (!mongoose.isValidObjectId(query.category)) throw new AppError(400, 'Danh mục không hợp lệ');
         filter.categoryId = new mongoose.Types.ObjectId(String(query.category));
+    }
+    if (query.auction === 'true') {
+        filter.isAuction = true;
     }
 
     const min = query.minPrice !== undefined && query.minPrice !== '' ? Number(query.minPrice) : undefined;
@@ -145,6 +163,7 @@ exports.searchProducts = (req, res) => listProductsCore(req, res, { requireKeywo
 exports.getProductById = async (req, res) => {
     const startedAt = Date.now();
     const product = await Product.findOne({ _id: req.params.id, status: 'active' })
+        .select('-maxBidAmount -autoAcceptPrice -minOfferPrice')
         .populate('categoryId', 'name')
         .populate('sellerId', 'username fullName avatarURL createdAt')
         .lean();

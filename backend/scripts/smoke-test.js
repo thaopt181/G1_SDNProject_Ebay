@@ -268,6 +268,49 @@ const run = async () => {
         check((await buyer2('PATCH', `/notifications/${nId}/read`)).status === 404, 'Thông báo người khác -> 404');
         await buyer('PATCH', '/notifications/read-all');
         check((await buyer('GET', '/notifications')).data.unreadCount === 0, 'FR46 đánh dấu tất cả đã đọc');
+
+        section('Mở rộng - Wishlist & Auction');
+        r = await buyer('GET', '/wishlist');
+        check(r.status === 200 && r.data.items.length >= 2, 'Wishlist lấy danh sách đã lưu');
+        r = await buyer('POST', '/wishlist', { productId: products[1]._id });
+        check(r.status === 201 && r.data.items.some((p) => p._id === products[1]._id), 'Wishlist thêm sản phẩm');
+        r = await buyer('DELETE', `/wishlist/${products[1]._id}`);
+        check(r.status === 200 && !r.data.items.some((p) => p._id === products[1]._id), 'Wishlist xoá sản phẩm');
+
+        r = await guest('GET', '/auctions?onlyLive=true');
+        check(r.status === 200 && r.data.items.length === 4, 'Auction danh sách phiên đấu giá đang diễn ra');
+        const auctionItem = r.data.items.find((p) => p.title.includes('G-Shock')) || r.data.items[0];
+        r = await guest('GET', `/auctions/${auctionItem._id}/bids`);
+        check(r.status === 200 && r.data.items.length >= 2, 'Auction lịch sử đặt giá');
+        check((await buyer('POST', `/auctions/${auctionItem._id}/bids`, { bidAmount: auctionItem.currentBid })).status === 400, 'Auction giá thấp hơn/bằng giá hiện tại -> 400');
+        // Test Proxy Auto-bid: buyer2 đang giữ maxBid = 85 trên G-Shock -> buyer đặt 75 bị auto-outbid lên 76
+        r = await buyer('POST', `/auctions/${auctionItem._id}/bids`, { bidAmount: 75, autoBid: true });
+        check(r.status === 201 && r.data.outbidImmediately === true && r.data.currentBid === 76, 'Auction Proxy Auto-bid giữ ngôi đầu cho người có maxBid cao hơn');
+        // Đặt vượt trần 85 với autoBid=true -> chỉ nhảy lên 86 ($85 + $1)
+        r = await buyer('POST', `/auctions/${auctionItem._id}/bids`, { bidAmount: 100, autoBid: true });
+        check(r.status === 201 && r.data.currentBid === 86, 'Auction đặt giá tự động vượt trần -> chỉ trả đúng 86');
+        r = await buyer('GET', '/auctions/my-bids');
+        check(r.status === 200 && r.data.items.some((b) => b.product._id === auctionItem._id && b.isLeading), 'Auction danh sách đấu giá của tôi');
+
+        // Chốt thanh toán sản phẩm thắng đấu giá (Wilson Basketball)
+        const wonRow = r.data.items.find((b) => b.resultStatus === 'won');
+        check(!!wonRow, 'Auction có phiên đã thắng chờ thanh toán');
+        r = await buyer('POST', '/orders/preview', { auctionProductId: wonRow.product._id });
+        check(r.status === 200 && r.data.subtotal === wonRow.currentBid, 'Auction preview đúng giá thắng đấu giá');
+        r = await buyer('POST', '/orders', { addressId, paymentMethod: 'COD', auctionProductId: wonRow.product._id });
+        check(r.status === 201 && r.data.subtotal === wonRow.currentBid, 'Auction chốt đơn thắng đấu giá thành công');
+
+        section('Mở rộng - Best Offer (Trả giá)');
+        const iphone = products.find((p) => p.title.includes('iPhone 14'));
+        r = await buyer('POST', '/offers', { productId: iphone._id, offerPrice: 300, quantity: 1 });
+        check(r.status === 201 && r.data.status === 'declined', 'Best Offer giá quá thấp -> bị từ chối');
+        r = await buyer('POST', '/offers', { productId: iphone._id, offerPrice: 550, quantity: 1 });
+        check(r.status === 201 && r.data.status === 'accepted', 'Best Offer đạt ngưỡng tự động -> được chấp nhận');
+        const acceptedOfferId = r.data._id;
+        r = await buyer('POST', '/orders', { addressId, paymentMethod: 'COD', offerId: acceptedOfferId });
+        check(r.status === 201 && r.data.subtotal === 550, 'Best Offer thanh toán đúng giá đã chốt');
+        r = await buyer('GET', '/offers/my-offers');
+        check(r.status === 200 && r.data.items.some((o) => o._id === acceptedOfferId && o.status === 'ordered'), 'Best Offer lịch sử trả giá của tôi');
     } finally {
         server.close();
         await mongoose.connection.db.dropDatabase();

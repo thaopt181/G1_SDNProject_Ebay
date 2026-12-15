@@ -10,7 +10,7 @@ import { Alert, Badge, Button, Card, Col, Form, Image, ListGroup, Row } from 're
 import { orderApi, returnApi } from '../../api/orders';
 import Loading from '../../components/Loading';
 import OrderStatusSteps from '../../components/OrderStatusSteps';
-import { formatDate, formatPrice, imageUrl, ORDER_STATUS, PAYMENT_METHOD, PAYMENT_STATUS, RETURN_REASONS, RETURN_STATUS } from '../../utils/format';
+import { formatDate, formatPrice, imageUrl, onImgError, ORDER_STATUS, PAYMENT_METHOD, PAYMENT_STATUS, RETURN_REASONS, RETURN_STATUS } from '../../utils/format';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -89,7 +89,7 @@ export default function OrderDetailPage() {
                         <ListGroup variant="flush">
                             {order.items.map((i) => (
                                 <ListGroup.Item key={i._id} className="d-flex gap-3 align-items-center">
-                                    <Image src={imageUrl(i.image)} className="thumb-sm" />
+                                    <Image src={imageUrl(i.image)} className="thumb-sm" onError={onImgError} />
                                     <div className="flex-grow-1">
                                         <Link to={`/products/${i.productId}`} className="text-dark">
                                             {i.title}

@@ -24,6 +24,9 @@ const Payment = require('../models/Payment');
 const Address = require('../models/Address');
 const Cart = require('../models/Cart');
 const Coupon = require('../models/Coupon');
+const Product = require('../models/Product');
+const Inventory = require('../models/Inventory');
+const Offer = require('../models/Offer');
 const AppError = require('../utils/AppError');
 const logger = require('../utils/logger');
 const { getCartDetail } = require('../utils/cart');
@@ -59,12 +62,79 @@ const getCheckoutCart = async (userId) => {
     return cart;
 };
 
+// Lấy danh sách hàng cần thanh toán từ 1 trong 3 nguồn: Giỏ hàng | Thắng đấu giá | Best Offer đã duyệt
+const resolveCheckoutSource = async (userId, { auctionProductId, offerId } = {}) => {
+    if (auctionProductId) {
+        if (!mongoose.isValidObjectId(auctionProductId)) throw new AppError(400, 'ID sản phẩm đấu giá không hợp lệ');
+        const product = await Product.findOne({ _id: auctionProductId, status: 'active' }).lean();
+        if (!product || !product.isAuction) throw new AppError(404, 'Không tìm thấy phiên đấu giá');
+        if (!product.auctionEndTime || new Date(product.auctionEndTime) > new Date()) {
+            throw new AppError(400, 'Phiên đấu giá chưa kết thúc');
+        }
+        if (String(product.highestBidder) !== String(userId)) {
+            throw new AppError(403, 'Bạn không phải người chiến thắng phiên đấu giá này');
+        }
+        if (product.auctionWinnerOrderId) {
+            throw new AppError(409, 'Phiên đấu giá này đã được tạo đơn hàng thanh toán');
+        }
+        const inv = await Inventory.findOne({ productId: product._id }).select('quantity').lean();
+        if (!inv || inv.quantity < 1) throw new AppError(400, 'Sản phẩm đấu giá hiện đã hết hàng');
+
+        const unitPrice = Math.round(Number(product.currentBid ?? product.startingPrice ?? product.price) * 100) / 100;
+        const item = {
+            _id: product._id,
+            productId: product._id,
+            sellerId: product.sellerId,
+            title: `${product.title} (Thắng đấu giá)`,
+            image: product.images?.[0] || '',
+            price: unitPrice,
+            quantity: 1,
+            lineTotal: unitPrice,
+            available: true,
+        };
+        return { mode: 'AUCTION', auctionProductId: product._id, cart: { items: [item], subtotal: unitPrice, totalQuantity: 1, hasIssues: false } };
+    }
+
+    if (offerId) {
+        if (!mongoose.isValidObjectId(offerId)) throw new AppError(400, 'ID đề nghị trả giá không hợp lệ');
+        const offer = await Offer.findById(offerId).lean();
+        if (!offer) throw new AppError(404, 'Không tìm thấy đề nghị trả giá');
+        if (String(offer.buyerId) !== String(userId)) throw new AppError(403, 'Bạn không có quyền thanh toán đề nghị này');
+        if (offer.status !== 'accepted') throw new AppError(400, 'Đề nghị trả giá chưa được chấp nhận hoặc đã được đặt hàng');
+
+        const product = await Product.findOne({ _id: offer.productId, status: 'active' }).lean();
+        if (!product) throw new AppError(404, 'Sản phẩm không còn tồn tại');
+        const inv = await Inventory.findOne({ productId: product._id }).select('quantity').lean();
+        if (!inv || inv.quantity < offer.quantity) throw new AppError(400, `Kho chỉ còn ${inv?.quantity || 0} sản phẩm`);
+
+        const lineTotal = Math.round(offer.offerPrice * offer.quantity * 100) / 100;
+        const item = {
+            _id: offer._id,
+            productId: product._id,
+            sellerId: product.sellerId,
+            title: `${product.title} (Giá thoả thuận)`,
+            image: product.images?.[0] || '',
+            price: offer.offerPrice,
+            quantity: offer.quantity,
+            lineTotal,
+            available: true,
+        };
+        return { mode: 'OFFER', offerId: offer._id, cart: { items: [item], subtotal: lineTotal, totalQuantity: offer.quantity, hasIssues: false } };
+    }
+
+    const cart = await getCheckoutCart(userId);
+    return { mode: 'CART', cart };
+};
+
 /**
  * FR30 - Xem trước tổng tiền ở trang Checkout (chưa tạo đơn, chưa trừ kho)
- * Body: { couponCode? }
+ * Body: { couponCode?, auctionProductId?, offerId? }
  */
 exports.previewOrder = async (req, res) => {
-    const cart = await getCheckoutCart(req.user._id);
+    const { cart } = await resolveCheckoutSource(req.user._id, {
+        auctionProductId: req.body.auctionProductId,
+        offerId: req.body.offerId,
+    });
     const totals = await calculateOrderTotals({ cart, couponCode: req.body.couponCode, userId: req.user._id });
 
     res.json({
@@ -98,7 +168,7 @@ exports.previewOrder = async (req, res) => {
  */
 exports.createOrder = async (req, res) => {
     const userId = req.user._id;
-    const { addressId, couponCode } = req.body;
+    const { addressId, couponCode, auctionProductId, offerId } = req.body;
     const paymentMethod = String(req.body.paymentMethod || '').toUpperCase();
     const note = String(req.body.note || '').trim().slice(0, 500);
 
@@ -106,8 +176,9 @@ exports.createOrder = async (req, res) => {
     if (!PAYMENT_METHODS.includes(paymentMethod)) throw new AppError(400, 'Phương thức thanh toán phải là COD hoặc PAYPAL');
     const address = await getOwnAddress(addressId, userId);
 
-    // ----- Bước 2: giỏ hàng + kiểm tra sản phẩm, tồn kho -----
-    const cart = await getCheckoutCart(userId);
+    // ----- Bước 2: nguồn hàng (giỏ hàng / thắng đấu giá / best offer) + kiểm tra tồn kho -----
+    const source = await resolveCheckoutSource(userId, { auctionProductId, offerId });
+    const { cart, mode } = source;
 
     // ----- Bước 3: tính tiền (FR30) -----
     const totals = await calculateOrderTotals({ cart, couponCode, userId });
@@ -166,8 +237,22 @@ exports.createOrder = async (req, res) => {
             }))
         );
 
-        // ----- Bước 7: làm trống giỏ hàng sau khi đặt thành công -----
-        await Cart.updateOne({ userId }, { $set: { items: [] } });
+        // ----- Bước 7: cập nhật trạng thái nguồn hàng (giỏ hàng / đấu giá / best offer) -----
+        if (mode === 'CART') {
+            await Cart.updateOne({ userId }, { $set: { items: [] } });
+        } else if (mode === 'AUCTION') {
+            const settled = await Product.updateOne(
+                { _id: source.auctionProductId, auctionWinnerOrderId: null },
+                { $set: { auctionWinnerOrderId: order._id } }
+            );
+            if (settled.modifiedCount === 0) throw new AppError(409, 'Phiên đấu giá này đã được thanh toán trước đó');
+        } else if (mode === 'OFFER') {
+            const settled = await Offer.updateOne(
+                { _id: source.offerId, buyerId: userId, status: 'accepted' },
+                { $set: { status: 'ordered', orderId: order._id } }
+            );
+            if (settled.modifiedCount === 0) throw new AppError(409, 'Đề nghị trả giá này đã được đặt hàng trước đó');
+        }
     } catch (error) {
         // ----- Hoàn tác khi có lỗi giữa chừng -----
         await releaseStock(reserved);

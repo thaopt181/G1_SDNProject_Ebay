@@ -80,7 +80,7 @@ export default function RegisterPage() {
                                 <Form.Control.Feedback type="invalid">{fieldErrors.email}</Form.Control.Feedback>
                             </Form.Group>
                             <Form.Group className="mb-3">
-                                <Form.Label>Username (không bắt buộc)</Form.Label>
+                                <Form.Label>Tên đăng nhập (không bắt buộc)</Form.Label>
                                 <Form.Control name="username" value={form.username} onChange={onChange} isInvalid={!!fieldErrors.username} placeholder="Tự tạo từ email nếu bỏ trống" />
                                 <Form.Control.Feedback type="invalid">{fieldErrors.username}</Form.Control.Feedback>
                             </Form.Group>

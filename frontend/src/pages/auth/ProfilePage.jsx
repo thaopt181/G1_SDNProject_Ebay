@@ -70,7 +70,7 @@ export default function ProfilePage() {
                                         <Form.Control value={user?.email || ''} disabled />
                                     </Form.Group>
                                     <Form.Group className="mb-3">
-                                        <Form.Label>Username</Form.Label>
+                                        <Form.Label>Tên đăng nhập</Form.Label>
                                         <Form.Control value={form.username} onChange={(e) => setForm({ ...form, username: e.target.value })} required />
                                     </Form.Group>
                                     <Form.Group className="mb-3">

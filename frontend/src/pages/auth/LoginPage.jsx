@@ -44,11 +44,14 @@ export default function LoginPage() {
     };
 
     return (
-        <Row className="justify-content-center">
-            <Col md={8} lg={5}>
-                <Card className="shadow-sm">
+        <Row className="login-page justify-content-center align-items-stretch g-0">
+            <Col lg={6} className="login-promo d-none d-lg-flex">
+                <div><span className="eyebrow">CHÀO MỪNG TRỞ LẠI</span><h1>Mua sắm tiếp, không bỏ lỡ món đồ bạn yêu thích.</h1><p>Đăng nhập để quản lý giỏ hàng, theo dõi đơn mua và nhận những ưu đãi dành riêng cho bạn.</p></div>
+            </Col>
+            <Col md={8} lg={5} className="login-form-col">
+                <Card className="login-card border-0">
                     <Card.Body className="p-4">
-                        <h3 className="mb-3">Đăng nhập</h3>
+                        <div className="mb-4"><h2 className="mb-1">Đăng nhập tài khoản Người mua</h2><p className="text-muted">Rất vui được gặp lại bạn.</p></div>
                         {error && (
                             <Alert variant="danger">
                                 {error}
@@ -80,13 +83,14 @@ export default function LoginPage() {
                                 <Form.Label>Mật khẩu</Form.Label>
                                 <Form.Control type="password" name="password" value={form.password} onChange={onChange} required />
                             </Form.Group>
-                            <Button type="submit" className="w-100" disabled={submitting}>
+                            <Button type="submit" className="w-100 ebay-primary-btn" disabled={submitting}>
                                 {submitting ? 'Đang đăng nhập...' : 'Đăng nhập'}
                             </Button>
                         </Form>
                         <div className="text-center mt-3 small">
                             Chưa có tài khoản? <Link to="/register">Đăng ký</Link>
                         </div>
+                        <div className="demo-account mt-4"><strong>Tài khoản Buyer mẫu</strong><span>buyer@ebay.local / 123456</span></div>
                     </Card.Body>
                 </Card>
             </Col>

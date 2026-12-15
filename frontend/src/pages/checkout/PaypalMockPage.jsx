@@ -50,8 +50,8 @@ export default function PaypalMockPage() {
             <Col md={8} lg={5}>
                 <Card className="shadow border-0">
                     <Card.Header className="text-white text-center py-3" style={{ background: '#003087' }}>
-                        <div className="fs-4 fw-bold">PayPal Sandbox</div>
-                        <small>Môi trường thanh toán giả lập - không trừ tiền thật</small>
+                        <div className="fs-4 fw-bold">Cổng thanh toán PayPal (Giả lập)</div>
+                        <small>Môi trường thử nghiệm - không trừ tiền thật</small>
                     </Card.Header>
                     <Card.Body className="p-4">
                         {error && <Alert variant="danger">{error}</Alert>}

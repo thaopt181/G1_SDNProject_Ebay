@@ -1,13 +1,16 @@
 /**
  * PHẦN CHUNG - Khai báo route của toàn bộ ứng dụng (React Router v6)
- * Mỗi thành viên thêm route trang của mình vào đúng nhóm bên dưới.
+ * Kết hợp Layout chính, My eBay Sidebar (Style2), Wishlist & Auction (V2).
  */
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
+import MyEbayLayout from './components/MyEbayLayout';
 import ProtectedRoute from './components/ProtectedRoute';
 import NotFoundPage from './pages/NotFoundPage';
+import HomePage from './pages/HomePage';
 import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
+import { WishlistProvider } from './context/WishlistContext';
 
 // TV1 - Cường
 import RegisterPage from './pages/auth/RegisterPage';
@@ -32,40 +35,58 @@ import ReturnListPage from './pages/returns/ReturnListPage';
 import ReturnDetailPage from './pages/returns/ReturnDetailPage';
 // TV6 - Thảo
 import NotificationPage from './pages/notifications/NotificationPage';
+// Mở rộng: My eBay, Wishlist, Auction
+import MyEbaySummaryPage from './pages/myebay/MyEbaySummaryPage';
+import MyBidsPage from './pages/myebay/MyBidsPage';
+import MyOffersPage from './pages/myebay/MyOffersPage';
+import WishlistPage from './pages/wishlist/WishlistPage';
+import AuctionListPage from './pages/auction/AuctionListPage';
 
 export default function App() {
     return (
         <AuthProvider>
-            {/* CartProvider nằm trong AuthProvider vì cần biết user để chọn giỏ local / server */}
+            {/* CartProvider & WishlistProvider nằm trong AuthProvider để tự đồng bộ khi đăng nhập */}
             <CartProvider>
-                <Routes>
-                    <Route element={<Layout />}>
-                        {/* ===== Trang công khai ===== */}
-                        <Route index element={<ProductListPage />} />
-                        <Route path="/products/:id" element={<ProductDetailPage />} />
-                        <Route path="/cart" element={<CartPage />} />
-                        <Route path="/register" element={<RegisterPage />} />
-                        <Route path="/login" element={<LoginPage />} />
-                        <Route path="/verify-email" element={<VerifyEmailPage />} />
+                <WishlistProvider>
+                    <Routes>
+                        <Route element={<Layout />}>
+                            {/* ===== Trang công khai ===== */}
+                            <Route index element={<HomePage />} />
+                            <Route path="/products" element={<ProductListPage />} />
+                            <Route path="/products/:id" element={<ProductDetailPage />} />
+                            <Route path="/auctions" element={<AuctionListPage />} />
+                            <Route path="/wishlist" element={<WishlistPage />} />
+                            <Route path="/cart" element={<CartPage />} />
+                            <Route path="/register" element={<RegisterPage />} />
+                            <Route path="/login" element={<LoginPage />} />
+                            <Route path="/verify-email" element={<VerifyEmailPage />} />
 
-                        {/* ===== Trang cần đăng nhập ===== */}
-                        <Route element={<ProtectedRoute />}>
-                            <Route path="/profile" element={<ProfilePage />} />
-                            <Route path="/change-password" element={<ChangePasswordPage />} />
-                            <Route path="/addresses" element={<AddressPage />} />
-                            <Route path="/checkout" element={<CheckoutPage />} />
-                            <Route path="/paypal/checkout/:paymentId" element={<PaypalMockPage />} />
-                            <Route path="/order-success/:id" element={<OrderSuccessPage />} />
-                            <Route path="/orders" element={<OrderHistoryPage />} />
-                            <Route path="/orders/:id" element={<OrderDetailPage />} />
-                            <Route path="/returns" element={<ReturnListPage />} />
-                            <Route path="/returns/:id" element={<ReturnDetailPage />} />
-                            <Route path="/notifications" element={<NotificationPage />} />
+                            {/* ===== Trang cần đăng nhập ===== */}
+                            <Route element={<ProtectedRoute />}>
+                                <Route path="/checkout" element={<CheckoutPage />} />
+                                <Route path="/paypal/checkout/:paymentId" element={<PaypalMockPage />} />
+                                <Route path="/order-success/:id" element={<OrderSuccessPage />} />
+
+                                {/* Khung My eBay có Sidebar */}
+                                <Route element={<MyEbayLayout />}>
+                                    <Route path="/my-ebay" element={<MyEbaySummaryPage />} />
+                                    <Route path="/my-ebay/bids" element={<MyBidsPage />} />
+                                    <Route path="/my-ebay/offers" element={<MyOffersPage />} />
+                                    <Route path="/profile" element={<ProfilePage />} />
+                                    <Route path="/change-password" element={<ChangePasswordPage />} />
+                                    <Route path="/addresses" element={<AddressPage />} />
+                                    <Route path="/orders" element={<OrderHistoryPage />} />
+                                    <Route path="/orders/:id" element={<OrderDetailPage />} />
+                                    <Route path="/returns" element={<ReturnListPage />} />
+                                    <Route path="/returns/:id" element={<ReturnDetailPage />} />
+                                    <Route path="/notifications" element={<NotificationPage />} />
+                                </Route>
+                            </Route>
+
+                            <Route path="*" element={<NotFoundPage />} />
                         </Route>
-
-                        <Route path="*" element={<NotFoundPage />} />
-                    </Route>
-                </Routes>
+                    </Routes>
+                </WishlistProvider>
             </CartProvider>
         </AuthProvider>
     );

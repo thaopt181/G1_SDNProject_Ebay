@@ -9,7 +9,7 @@ import { Alert, Button, Card, Col, Image, ListGroup, Row } from 'react-bootstrap
 import { useCart } from '../../context/CartContext';
 import { useAuth } from '../../context/AuthContext';
 import QuantityInput from '../../components/QuantityInput';
-import { formatPrice, imageUrl } from '../../utils/format';
+import { formatPrice, imageUrl, onImgError } from '../../utils/format';
 
 export default function CartPage() {
     const { cart, updateItem, removeItem, clearCart, syncWarnings, clearSyncWarnings } = useCart();
@@ -69,7 +69,7 @@ export default function CartPage() {
                                 <Row className="align-items-center g-2">
                                     <Col xs={3} md={2}>
                                         <Link to={`/products/${item.productId}`}>
-                                            <Image src={imageUrl(item.image)} className="thumb rounded" />
+                                            <Image src={imageUrl(item.image)} className="thumb rounded" onError={onImgError} />
                                         </Link>
                                     </Col>
                                     <Col xs={9} md={5}>

@@ -12,6 +12,7 @@ import { productApi } from '../../api/products';
 import ProductCard from '../../components/ProductCard';
 import Paginator from '../../components/Paginator';
 import Loading from '../../components/Loading';
+import { categoryLabel } from '../../utils/format';
 
 const SORTS = [
     { value: '', label: 'Phù hợp nhất / Mới nhất' },
@@ -81,7 +82,7 @@ export default function ProductListPage() {
                             <option value="">Tất cả danh mục</option>
                             {categories.map((c) => (
                                 <option key={c._id} value={c._id}>
-                                    {c.name} ({c.productCount})
+                                    {categoryLabel(c.name)} ({c.productCount})
                                 </option>
                             ))}
                         </Form.Select>

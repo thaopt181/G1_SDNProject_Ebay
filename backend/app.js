@@ -67,6 +67,9 @@ app.use('/api/returns', require('./routes/returnRoutes')); // TV5 - Bình
 app.use('/api/reviews', require('./routes/reviewRoutes')); // TV6 - Thảo
 app.use('/api/coupons', require('./routes/couponRoutes')); // TV6 - Thảo
 app.use('/api/notifications', require('./routes/notificationRoutes')); // TV6 - Thảo
+app.use('/api/wishlist', require('./routes/wishlistRoutes')); // Danh sách theo dõi (Watchlist)
+app.use('/api/auctions', require('./routes/auctionRoutes')); // Đấu giá (Auction)
+app.use('/api/offers', require('./routes/offerRoutes')); // Trả giá (Best Offer)
 
 // ===== 7. Production: phục vụ luôn bản build React (frontend/dist) =====
 const clientDist = path.join(__dirname, '..', 'frontend', 'dist');

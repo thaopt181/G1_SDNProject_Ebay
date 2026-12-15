@@ -18,3 +18,27 @@ export const notificationApi = {
     markRead: (id) => client.patch(`/notifications/${id}/read`), // FR46
     markAllRead: () => client.patch('/notifications/read-all'), // FR46
 };
+
+export const wishlistApi = {
+    list: () => client.get('/wishlist'),
+    add: (productId) => client.post('/wishlist', { productId }),
+    remove: (productId) => client.delete(`/wishlist/${productId}`),
+    sync: (productIds) => client.post('/wishlist/sync', { productIds }),
+};
+
+export const auctionApi = {
+    list: (params) => client.get('/auctions', { params }),
+    bids: (productId) => client.get(`/auctions/${productId}/bids`),
+    placeBid: (productId, bidAmount) => client.post(`/auctions/${productId}/bids`, { bidAmount }),
+    myBids: () => client.get('/auctions/my-bids'),
+};
+
+export const offerApi = {
+    create: (data) => client.post('/offers', data),
+    myOffers: () => client.get('/offers/my-offers'),
+    getById: (id) => client.get(`/offers/${id}`),
+    acceptCounter: (id) => client.patch(`/offers/${id}/accept-counter`),
+    counter: (id, offerPrice) => client.patch(`/offers/${id}/counter`, { offerPrice }),
+    declineCounter: (id) => client.patch(`/offers/${id}/decline-counter`),
+    cancel: (id) => client.patch(`/offers/${id}/cancel`),
+};

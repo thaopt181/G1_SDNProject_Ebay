@@ -11,7 +11,7 @@
  *                                         -> PayPal: POST /api/payments/paypal -> trang PayPal giả lập
  */
 import { useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { Alert, Button, Card, Col, Form, Image, ListGroup, Row, Spinner } from 'react-bootstrap';
 import { addressApi } from '../../api/cart';
 import { orderApi, paymentApi } from '../../api/orders';
@@ -19,10 +19,16 @@ import { useCart } from '../../context/CartContext';
 import AddressFormModal from '../../components/AddressFormModal';
 import CouponBox from '../../components/CouponBox';
 import Loading from '../../components/Loading';
-import { formatPrice, imageUrl } from '../../utils/format';
+import Icon from '../../components/Icon';
+import { formatPrice, imageUrl, onImgError } from '../../utils/format';
 
 export default function CheckoutPage() {
     const navigate = useNavigate();
+    const [searchParams] = useSearchParams();
+    const auctionProductId = searchParams.get('auction') || undefined;
+    const offerId = searchParams.get('offer') || undefined;
+    const isDirectMode = Boolean(auctionProductId || offerId);
+
     const { cart, refreshCart } = useCart();
     const [addresses, setAddresses] = useState(null);
     const [addressId, setAddressId] = useState('');
@@ -46,17 +52,17 @@ export default function CheckoutPage() {
         loadAddresses().catch((err) => setError(err.message));
     }, []);
 
-    // FR30: tính lại tổng tiền mỗi khi giỏ hàng hoặc mã giảm giá thay đổi
+    // FR30: tính lại tổng tiền mỗi khi giỏ hàng, nguồn hàng hoặc mã giảm giá thay đổi
     useEffect(() => {
-        if (cart.items.length === 0) return;
+        if (!isDirectMode && cart.items.length === 0) return;
         orderApi
-            .preview({ couponCode: coupon?.code })
+            .preview({ couponCode: coupon?.code, auctionProductId, offerId })
             .then((res) => {
                 setPreview(res.data);
                 setError(null);
             })
             .catch((err) => setError(err.message));
-    }, [cart, coupon]);
+    }, [cart, coupon, isDirectMode, auctionProductId, offerId]);
 
     const placeOrder = async () => {
         setError(null);
@@ -67,8 +73,15 @@ export default function CheckoutPage() {
         setPlacing(true);
         try {
             // FR25, FR26: tạo đơn
-            const { data: order } = await orderApi.create({ addressId, paymentMethod, couponCode: coupon?.code, note });
-            await refreshCart(); // giỏ đã được làm trống ở server
+            const { data: order } = await orderApi.create({
+                addressId,
+                paymentMethod,
+                couponCode: coupon?.code,
+                note,
+                auctionProductId,
+                offerId,
+            });
+            if (!isDirectMode) await refreshCart(); // giỏ đã được làm trống ở server
 
             if (paymentMethod === 'COD') {
                 await paymentApi.cod(order._id); // FR28
@@ -80,13 +93,13 @@ export default function CheckoutPage() {
         } catch (err) {
             const details = (err.data?.errors || []).map((x) => `${x.title}: ${x.message}`).join('; ');
             setError(details ? `${err.message} (${details})` : err.message);
-            refreshCart().catch(() => {});
+            if (!isDirectMode) refreshCart().catch(() => {});
         } finally {
             setPlacing(false);
         }
     };
 
-    if (!placing && cart.items.length === 0) {
+    if (!placing && !isDirectMode && cart.items.length === 0) {
         return (
             <div className="text-center py-5">
                 <h4>Giỏ hàng trống</h4>
@@ -98,9 +111,26 @@ export default function CheckoutPage() {
     }
     if (!addresses) return error ? <Alert variant="danger">{error}</Alert> : <Loading />;
 
+    const summaryItems = preview?.items || (isDirectMode ? [] : cart.items);
+    const totalQty = summaryItems.reduce((s, i) => s + (i.quantity || 1), 0);
+
     return (
         <>
-            <h3 className="mb-3">Đặt hàng</h3>
+            <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <div>
+                    <Link to="/cart" className="small text-decoration-none">
+                        ← Quay lại giỏ hàng
+                    </Link>
+                    <h3 className="mb-0 mt-1">Thanh toán đơn hàng</h3>
+                </div>
+                <div className="d-flex align-items-center gap-2 small bg-light border rounded-pill px-3 py-1">
+                    <span className="text-muted">1. Giỏ hàng</span>
+                    <span>›</span>
+                    <strong className="text-primary">2. Giao hàng &amp; Thanh toán</strong>
+                    <span>›</span>
+                    <span className="text-muted">3. Hoàn tất</span>
+                </div>
+            </div>
             {error && <Alert variant="danger">{error}</Alert>}
             <Row className="g-3">
                 <Col lg={7}>
@@ -179,7 +209,7 @@ export default function CheckoutPage() {
                     <Card className="shadow-sm border-0">
                         <Card.Body>
                             <h5>3. Ưu đãi & ghi chú</h5>
-                            <CouponBox applied={coupon} onApplied={setCoupon} refreshKey={cart.subtotal} />
+                            <CouponBox applied={coupon} onApplied={setCoupon} refreshKey={preview?.subtotal || cart.subtotal} />
                             <Form.Group className="mt-3">
                                 <Form.Label>Ghi chú cho người bán</Form.Label>
                                 <Form.Control as="textarea" rows={2} maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} />
@@ -192,11 +222,11 @@ export default function CheckoutPage() {
                 <Col lg={5}>
                     <Card className="shadow-sm border-0 position-sticky" style={{ top: 80 }}>
                         <Card.Body>
-                            <h5>Đơn hàng ({cart.totalQuantity} sản phẩm)</h5>
+                            <h5>Đơn hàng ({totalQty} sản phẩm)</h5>
                             <ListGroup variant="flush" className="mb-3">
-                                {cart.items.map((i) => (
-                                    <ListGroup.Item key={i._id} className="d-flex gap-2 align-items-center px-0">
-                                        <Image src={imageUrl(i.image)} className="thumb-sm" />
+                                {summaryItems.map((i) => (
+                                    <ListGroup.Item key={i._id || i.productId} className="d-flex gap-2 align-items-center px-0">
+                                        <Image src={imageUrl(i.image)} className="thumb-sm" onError={onImgError} />
                                         <div className="flex-grow-1 small">
                                             {i.title}
                                             <div className="text-muted">
@@ -233,9 +263,13 @@ export default function CheckoutPage() {
                             ) : (
                                 <Loading text="Đang tính tiền..." />
                             )}
-                            <Button className="w-100 mt-3" size="lg" onClick={placeOrder} disabled={placing || !preview || !addressId}>
-                                {placing ? <Spinner size="sm" /> : paymentMethod === 'COD' ? 'Đặt hàng' : 'Đặt hàng & thanh toán PayPal'}
+                            <Button className="w-100 mt-3 rounded-pill" size="lg" onClick={placeOrder} disabled={placing || !preview || !addressId}>
+                                {placing ? <Spinner size="sm" /> : paymentMethod === 'COD' ? 'Xác nhận đặt hàng' : 'Đặt hàng & thanh toán PayPal'}
                             </Button>
+                            <div className="mt-3 p-2 rounded bg-light small text-muted d-flex align-items-center gap-2">
+                                <Icon name="shield" size={16} className="text-primary flex-shrink-0" />
+                                <span>Được bảo vệ bởi chính sách Bảo đảm hoàn tiền eBay trong vòng 30 ngày.</span>
+                            </div>
                         </Card.Body>
                     </Card>
                 </Col>

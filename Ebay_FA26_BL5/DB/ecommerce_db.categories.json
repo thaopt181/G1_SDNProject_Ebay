@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "68fca6cf4c8f3e89ebf31baf"
+  },
+  "name": "Electronics"
+},
+{
+  "_id": {
+    "$oid": "68fca6cf4c8f3e89ebf31bb0"
+  },
+  "name": "Fashion"
+},
+{
+  "_id": {
+    "$oid": "68fca6cf4c8f3e89ebf31bb1"
+  },
+  "name": "Books"
+},
+{
+  "_id": {
+    "$oid": "68fca6cf4c8f3e89ebf31bb2"
+  },
+  "name": "Home & Garden"
+}]

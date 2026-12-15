@@ -1,0 +1,147 @@
+[{
+  "_id": {
+    "$oid": "68fcb54684676dc79bf5b28e"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      },
+      "quantity": 1
+    },
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      },
+      "quantity": 1
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-25T11:32:22.825Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-28T06:13:55.759Z"
+  },
+  "__v": 5
+},
+{
+  "_id": {
+    "$oid": "68fcb65ea95731bf0ac46732"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "items": [],
+  "createdAt": {
+    "$date": "2025-10-25T11:37:02.775Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:16.506Z"
+  },
+  "__v": 72
+},
+{
+  "_id": {
+    "$oid": "68fcdec3fb73ecdec2e6902f"
+  },
+  "user": {
+    "$oid": "68fc9541366036ad1e9dfcf1"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      },
+      "quantity": 2
+    },
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      },
+      "quantity": 2
+    },
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      },
+      "quantity": 2
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-25T14:29:23.611Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T09:34:45.468Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "68ff3b4e7262093f31942fcb"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68ff3aae7262093f31942f0f"
+      },
+      "quantity": 1
+    },
+    {
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      },
+      "quantity": 1
+    },
+    {
+      "product": {
+        "$oid": "68ff3aae7262093f31942efa"
+      },
+      "quantity": 2
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-27T09:28:46.416Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:53:21.919Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "69030919b8b3f17f654a2594"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "items": [],
+  "createdAt": {
+    "$date": "2025-10-30T06:43:37.108Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:18:40.732Z"
+  },
+  "__v": 6
+},
+{
+  "_id": {
+    "$oid": "693a410b933485fe43c1dfc8"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "items": [],
+  "createdAt": {
+    "$date": "2025-12-11T03:56:59.209Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T06:22:09.088Z"
+  },
+  "__v": 17
+}]

@@ -1,0 +1,81 @@
+[{
+  "_id": {
+    "$oid": "6940e265d80e116862033713"
+  },
+  "code": "SALE20",
+  "discountPercent": 20,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2025-12-31T23:59:59.999Z",
+  "maxUsage": 100,
+  "timesUsed": 0,
+  "minOrderAmount": 50,
+  "isActive": true,
+  "updatedAt": {
+    "$date": "2025-12-16T05:57:36.376Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6940e265d80e116862033714"
+  },
+  "code": "SUMMER50",
+  "discountPercent": 50,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2025-03-16T23:59:59.999Z",
+  "maxUsage": 50,
+  "timesUsed": 0,
+  "minOrderAmount": 100,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6940e265d80e116862033715"
+  },
+  "code": "WELCOME10",
+  "discountPercent": 10,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2025-04-15T23:59:59.999Z",
+  "maxUsage": 200,
+  "timesUsed": 0,
+  "minOrderAmount": 20,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6940e265d80e116862033716"
+  },
+  "code": "FLASH30",
+  "discountPercent": 30,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2025-01-22T23:59:59.999Z",
+  "maxUsage": 30,
+  "timesUsed": 0,
+  "minOrderAmount": 75,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6940e265d80e116862033717"
+  },
+  "code": "NEWYEAR25",
+  "discountPercent": 25,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2025-03-01T23:59:59.999Z",
+  "maxUsage": 150,
+  "timesUsed": 0,
+  "minOrderAmount": 60,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6940e265d80e116862033718"
+  },
+  "code": "VIP15",
+  "discountPercent": 15,
+  "startDate": "2025-01-15T00:00:00.000Z",
+  "endDate": "2026-01-15T23:59:59.999Z",
+  "maxUsage": 500,
+  "timesUsed": 0,
+  "minOrderAmount": 30,
+  "isActive": true
+}]

@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "68fc9c19366036ad1e9dfd2a"
+  },
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "storeName": "Roar",
+  "description": "Cửa hàng bán đồ lưu niệm????",
+  "bannerImageURL": "không cần",
+  "createdAt": {
+    "$date": "2025-10-25T09:44:57.961Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T11:44:11.044Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ff38717262093f31942ea4"
+  },
+  "seller": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "storeName": "Cửa hàng gia dụng",
+  "description": "đây là shop dụng cụ học tập",
+  "bannerImageURL": "không cần",
+  "createdAt": {
+    "$date": "2025-10-27T09:16:33.438Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:30:11.297Z"
+  },
+  "__v": 0
+}]

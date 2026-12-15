@@ -1,0 +1,115 @@
+[{
+  "_id": {
+    "$oid": "68fcd4d580fb94a0f9d2d244"
+  },
+  "product": {
+    "$oid": "68fca72fd0ae6d73aac48267"
+  },
+  "reviewer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "order": {
+    "$oid": "68fcd11a65dc022e202c9ef7"
+  },
+  "rating": 4,
+  "comment": "sản phẩm bình thường",
+  "createdAt": {
+    "$date": "2025-10-25T13:47:01.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:47:01.238Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd7f180fb94a0f9d2d3d7"
+  },
+  "product": {
+    "$oid": "68fca72fd0ae6d73aac48268"
+  },
+  "reviewer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "order": {
+    "$oid": "68fcd7b180fb94a0f9d2d34f"
+  },
+  "rating": 5,
+  "comment": "okok",
+  "createdAt": {
+    "$date": "2025-10-25T14:00:17.169Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T14:00:17.169Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd7f580fb94a0f9d2d3dc"
+  },
+  "product": {
+    "$oid": "68fca72fd0ae6d73aac48269"
+  },
+  "reviewer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "order": {
+    "$oid": "68fcd7b180fb94a0f9d2d34f"
+  },
+  "rating": 5,
+  "comment": "ok",
+  "createdAt": {
+    "$date": "2025-10-25T14:00:21.956Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T14:00:21.956Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690308ecb8b3f17f654a257f"
+  },
+  "product": {
+    "$oid": "68ff3aae7262093f31942ef9"
+  },
+  "reviewer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "order": {
+    "$oid": "6903088c6369caf4c6b0b981"
+  },
+  "rating": 5,
+  "comment": "đẹp mà, mấy con gà thì biết cái gì",
+  "createdAt": {
+    "$date": "2025-10-30T06:42:52.218Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:42:52.218Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903099db8b3f17f654a2685"
+  },
+  "product": {
+    "$oid": "68fca72fd0ae6d73aac48267"
+  },
+  "reviewer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "order": {
+    "$oid": "6903097fb8b3f17f654a264c"
+  },
+  "rating": 5,
+  "comment": "mấy con gà biết làm sao được",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:49.197Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:45:49.197Z"
+  },
+  "__v": 0
+}]

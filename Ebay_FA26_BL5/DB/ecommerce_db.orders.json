@@ -1,0 +1,2151 @@
+[{
+  "_id": {
+    "$oid": "68fcbfac139e8641f065608e"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2025-10-25T12:16:44.529Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:08:55.462Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fccca915a71b021e5d6b1d"
+  },
+  "buyer": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "shippingAddress": {
+    "fullName": "343",
+    "phone": "535",
+    "street": "3535",
+    "city": "3535",
+    "country": "3535"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 2,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 1309,
+  "shippingPrice": 0,
+  "totalPrice": 1309,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:12:09.434Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:12:56.621Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd11a65dc022e202c9ef7"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 5,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 6000,
+  "shippingPrice": 0,
+  "totalPrice": 6000,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:31:06.810Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:31:22.660Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd69a80fb94a0f9d2d298"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1200,
+  "shippingPrice": 0,
+  "totalPrice": 1200,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:54:34.270Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:59:53.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd6a580fb94a0f9d2d2c4"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 3,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 57,
+  "shippingPrice": 0,
+  "totalPrice": 57,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:54:45.796Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:59:50.928Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd6b680fb94a0f9d2d2f7"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:55:02.780Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:59:48.378Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcd7b180fb94a0f9d2d34f"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 15,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 18064,
+  "shippingPrice": 0,
+  "totalPrice": 18064,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T13:59:13.492Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T13:59:45.936Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcda95fb73ecdec2e68fb9"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 2,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 1309,
+  "shippingPrice": 0,
+  "totalPrice": 1309,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T14:11:33.753Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T15:59:31.909Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf1ea8af9f91586de1cca"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 2,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 2,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 2490,
+  "shippingPrice": 0,
+  "totalPrice": 2490,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-25T15:51:06.117Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:05:14.857Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf2128af9f91586de1d2a"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "processing",
+  "createdAt": {
+    "$date": "2025-10-25T15:51:46.756Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:04:56.366Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf7e64038f259a51bff43"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 2,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 2,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 2490,
+  "shippingPrice": 0,
+  "totalPrice": 2490,
+  "status": "pending_confirmation",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:16:38.695Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:16:38.695Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf8487fc1192888f026ec"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "shipped",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:18:16.015Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:34:55.410Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf88ff743b41e39ab787c"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "processing",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:19:27.109Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:28:05.532Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9123f76a4521ada9568"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1200,
+  "shippingPrice": 0,
+  "totalPrice": 1200,
+  "status": "processing",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:21:38.984Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:34:50.899Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9423f76a4521ada95a0"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "pending_confirmation",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:22:26.486Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:22:26.486Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa033f76a4521ada95d2"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "shipped",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:25:39.598Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:59.957Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa0a3f76a4521ada95f8"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "shipped",
+  "seller": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "createdAt": {
+    "$date": "2025-10-25T16:25:46.521Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:26:19.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfd17090b61e797f91780"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/gWcEcXo.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam An Phước",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2025-10-25T16:38:47.326Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:40:08.320Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690089018a36ddbfb9fcb594"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 103,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    },
+    {
+      "title": "Ổ cứng SSD Portable 1TB Samsung T7",
+      "quantity": 1,
+      "price": 3200000,
+      "image": "https://example.com/ssd_t7.webp",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efa"
+      }
+    },
+    {
+      "title": "Tai nghe Bluetooth chống ồn Sony XM5",
+      "quantity": 1,
+      "price": 6500000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef9"
+      }
+    },
+    {
+      "title": "Smartwatch Series 8 Pro",
+      "quantity": 1,
+      "price": 7500000,
+      "image": "https://example.com/watch_pro.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef7"
+      }
+    },
+    {
+      "title": "Loa Bluetooth JBL Charge 5",
+      "quantity": 1,
+      "price": 3550000,
+      "image": "https://example.com/jbl_speaker.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efb"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 20751957,
+  "shippingPrice": 0,
+  "totalPrice": 20751957,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-28T09:12:33.188Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-28T09:12:33.188Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d189537ef3dd83d5caad"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam Đình Tú",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T08:34:17.928Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:34:17.928Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d2e7537ef3dd83d5cb08"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1200,
+  "shippingPrice": 0,
+  "totalPrice": 1200,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T08:40:07.357Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:40:07.357Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d4fc99581449833ee828"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Smartwatch Series 8 Pro",
+      "quantity": 1,
+      "price": 7500000,
+      "image": "https://example.com/watch_pro.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef7"
+      }
+    },
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 7501200,
+  "shippingPrice": 0,
+  "totalPrice": 7501200,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T08:49:00.465Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:49:00.465Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d6c8ff9f105da2700f47"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tủ lạnh mini 90L Inverter",
+      "quantity": 1,
+      "price": 42,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942f0e"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 42,
+  "shippingPrice": 0,
+  "totalPrice": 42,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T08:56:40.616Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:56:40.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d7094d7e76fd7d63d787"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tủ lạnh mini 90L Inverter",
+      "quantity": 1,
+      "price": 42,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942f0e"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 42,
+  "shippingPrice": 0,
+  "totalPrice": 42,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T08:57:45.148Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:57:45.148Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e5e5791976fdca9fb60f"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú",
+      "quantity": 3,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 2,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 2535,
+  "shippingPrice": 0,
+  "totalPrice": 2535,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:01:09.982Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:01:09.982Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e688791976fdca9fb654"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 2,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 2400,
+  "shippingPrice": 0,
+  "totalPrice": 2400,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:03:52.230Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:03:52.230Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e702791976fdca9fb67b"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam Đình Tú",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:05:54.194Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:05:54.194Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e7a4d333d9643d1d73c1"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    },
+    {
+      "title": "Áo Sơ mi nam Đình Tú",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1245,
+  "shippingPrice": 0,
+  "totalPrice": 1245,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:08:36.783Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:08:36.783Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ec3ede09920179349f97"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tập Hợp Truyện Ngắn Nguyễn Nhật Ánh",
+      "quantity": 1,
+      "price": 160,
+      "image": "https://example.com/nna_collection.png",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efe"
+      }
+    },
+    {
+      "title": "Sách giáo trình Python Cơ bản",
+      "quantity": 1,
+      "price": 25,
+      "image": "https://example.com/python_book.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942eff"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 185,
+  "shippingPrice": 0,
+  "totalPrice": 185,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:28:14.986Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:28:14.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901edef564234f64cdb85e3"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Laptop Ultrabook Dell XPS 13 i7",
+      "quantity": 1,
+      "price": 3500,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942f0b"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 3500,
+  "shippingPrice": 0,
+  "totalPrice": 3500,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:35:27.419Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:35:27.419Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ee17564234f64cdb860b"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Giày Sneakers Trắng Da PU",
+      "quantity": 1,
+      "price": 790,
+      "image": "https://example.com/sneakers.png",
+      "product": {
+        "$oid": "68ff3aae7262093f31942f03"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 790,
+  "shippingPrice": 0,
+  "totalPrice": 790,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T10:36:07.432Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:36:07.432Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020a5b2c2af1cd25ae473d"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tiểu Thuyết \"Rừng Na Uy\"",
+      "quantity": 1,
+      "price": 110000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efd"
+      }
+    },
+    {
+      "title": "Tập Hợp Truyện Ngắn Nguyễn Nhật Ánh",
+      "quantity": 1,
+      "price": 160,
+      "image": "https://example.com/nna_collection.png",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efe"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 110160,
+  "shippingPrice": 0,
+  "totalPrice": 110160,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T12:36:43.217Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:36:43.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020adb2c2af1cd25ae4770"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tai nghe Bluetooth chống ồn Sony XM5",
+      "quantity": 1,
+      "price": 6500000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef9"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 6500000,
+  "shippingPrice": 0,
+  "totalPrice": 6500000,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T12:38:51.843Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:38:51.843Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c206594696f126462cc"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Sách giáo trình Python Cơ bản",
+      "quantity": 1,
+      "price": 25,
+      "image": "https://example.com/python_book.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942eff"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 25,
+  "shippingPrice": 0,
+  "totalPrice": 25,
+  "status": "processing",
+  "createdAt": {
+    "$date": "2025-10-29T12:44:16.584Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:21:49.575Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c836594696f126462f7"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tiểu Thuyết \"Rừng Na Uy\"",
+      "quantity": 1,
+      "price": 110000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942efd"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 110000,
+  "shippingPrice": 0,
+  "totalPrice": 110000,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T12:45:55.658Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:45:55.658Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020e876594696f1264636f"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tai nghe Bluetooth chống ồn Sony XM5",
+      "quantity": 1,
+      "price": 6500000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef9"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 6500000,
+  "shippingPrice": 0,
+  "totalPrice": 6500000,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-29T12:54:31.679Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:54:31.679Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903088c6369caf4c6b0b981"
+  },
+  "buyer": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Văn Xuế",
+    "phone": "987654321",
+    "street": "123123123",
+    "city": "Hanoi",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Tai nghe Bluetooth chống ồn Sony XM5",
+      "quantity": 1,
+      "price": 6500000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef9"
+      }
+    },
+    {
+      "title": "Bàn phím cơ Tenkeyless RGB",
+      "quantity": 1,
+      "price": 1890000,
+      "image": "https://example.com/keyboard.png",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef8"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 8390000,
+  "shippingPrice": 0,
+  "totalPrice": 8390000,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-30T06:41:16.481Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:34.024Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69030934b8b3f17f654a25bb"
+  },
+  "buyer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Đình Tú",
+    "phone": "987654321",
+    "street": "123456",
+    "city": "Hanoi",
+    "country": "1"
+  },
+  "orderItems": [
+    {
+      "title": "Tai nghe Bluetooth chống ồn Sony XM5",
+      "quantity": 1,
+      "price": 6500000,
+      "image": "url_anh_mac_dinh.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef9"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 6500000,
+  "shippingPrice": 0,
+  "totalPrice": 6500000,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:04.717Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:04.717Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903094fb8b3f17f654a25f0"
+  },
+  "buyer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Đình Tú",
+    "phone": "987654321",
+    "street": "123456",
+    "city": "Hanoi",
+    "country": "1"
+  },
+  "orderItems": [
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 19,
+  "shippingPrice": 0,
+  "totalPrice": 19,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:31.705Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:31.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903097fb8b3f17f654a264c"
+  },
+  "buyer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Đình Tú",
+    "phone": "987654321",
+    "street": "123456",
+    "city": "Hanoi",
+    "country": "1"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 1200,
+  "shippingPrice": 0,
+  "totalPrice": 1200,
+  "status": "shipped",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:19.580Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:45:36.642Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6929934e27e025e0b7cde94d"
+  },
+  "buyer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Đình Tú",
+    "phone": "987654321",
+    "street": "123456",
+    "city": "Hanoi",
+    "country": "1"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú đầu cắt moi",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "COD",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "pending_confirmation",
+  "createdAt": {
+    "$date": "2025-11-28T12:19:26.750Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:19:26.750Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692d3340caab79ad49fd1fa0"
+  },
+  "buyer": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "shippingAddress": {
+    "fullName": "Trần Đình Tú",
+    "phone": "987654321",
+    "street": "123456",
+    "city": "Hanoi",
+    "country": "1"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú đầu cắt moi",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    },
+    {
+      "title": "Smartwatch Series 8 Pro",
+      "quantity": 1,
+      "price": 7500000,
+      "image": "https://example.com/watch_pro.jpg",
+      "product": {
+        "$oid": "68ff3aae7262093f31942ef7"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 7500045,
+  "shippingPrice": 0,
+  "totalPrice": 7500045,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-01T06:18:40.723Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:18:40.723Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a43d8933485fe43c1e02e"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 19,
+  "shippingPrice": 0,
+  "totalPrice": 19,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-11T04:08:56.086Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:08:56.086Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4704933485fe43c1e135"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú đầu cắt moi",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-11T04:22:28.768Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:22:28.768Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4745933485fe43c1e182"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú đầu cắt moi",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-11T04:23:33.004Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:23:33.004Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a485f933485fe43c1e1ff"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Sơ mi nam Đình Tú đầu cắt moi",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://i.imgur.com/LvRIhET.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48268"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 45,
+  "shippingPrice": 0,
+  "totalPrice": 45,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-11T04:28:15.706Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:28:15.706Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a48e8933485fe43c1e258"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Sách \"Atomic Habits\" (Bản tiếng Anh)",
+      "quantity": 1,
+      "price": 19,
+      "image": "https://i.imgur.com/4y3Bn2b.png",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48269"
+      }
+    }
+  ],
+  "paymentMethod": "PayPal",
+  "itemsPrice": 19,
+  "shippingPrice": 0,
+  "totalPrice": 19,
+  "status": "pending_payment",
+  "createdAt": {
+    "$date": "2025-12-11T04:30:32.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:30:32.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6940f4cfa2ab7b30eb3d53d4"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "iPhone 15 Pro Max 256GB",
+      "quantity": 1,
+      "price": 1200,
+      "image": "https://i.imgur.com/g7SnhIp.jpeg",
+      "product": {
+        "$oid": "68fca72fd0ae6d73aac48267"
+      }
+    }
+  ],
+  "paymentMethod": "momo",
+  "itemsPrice": 1200,
+  "shippingPrice": 15,
+  "totalPrice": 975,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2025-12-16T05:57:35.719Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T05:58:09.177Z"
+  },
+  "__v": 0,
+  "paymentResult": {
+    "id": "1765864683938",
+    "status": "failed",
+    "update_time": "2025-12-16T05:58:09.176Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "694246071e3740cc256b829d"
+  },
+  "buyer": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "shippingAddress": {
+    "fullName": "Nguyễn Quốc Long",
+    "phone": "0988292003",
+    "street": "Việt Nam",
+    "city": "Hưng Yên",
+    "country": "Vietnam"
+  },
+  "orderItems": [
+    {
+      "title": "Áo Polo Nam Cotton Pima",
+      "quantity": 1,
+      "price": 45,
+      "image": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=800&q=80",
+      "product": {
+        "$oid": "68ff3aae7262093f31942f01"
+      }
+    }
+  ],
+  "paymentMethod": "momo",
+  "itemsPrice": 45,
+  "shippingPrice": 15,
+  "totalPrice": 60,
+  "status": "pending_confirmation",
+  "seller": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "createdAt": {
+    "$date": "2025-12-17T05:56:23.160Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T05:57:01.539Z"
+  },
+  "__v": 0,
+  "paymentResult": {
+    "id": "4631476292",
+    "status": "paid",
+    "update_time": "2025-12-17T05:57:01.534Z"
+  },
+  "paidAt": {
+    "$date": "2025-12-17T05:57:01.534Z"
+  }
+}]

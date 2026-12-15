@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "username": "trandinhtu",
+  "email": "dinhtubadao@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "seller",
+  "avatarURL": "",
+  "createdAt": {
+    "$date": "2025-10-25T08:28:27.373Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T11:44:11.045Z"
+  },
+  "__v": 0,
+  "store": {
+    "$oid": "68fc9c19366036ad1e9dfd2a"
+  }
+},
+{
+  "_id": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "username": "Christ",
+  "email": "buyer@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "buyer",
+  "avatarURL": "https://i.imgur.com/LvRIhET.jpeg",
+  "createdAt": {
+    "$date": "2025-10-25T09:15:28.811Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T14:35:41.153Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fc9541366036ad1e9dfcf1"
+  },
+  "username": "admin",
+  "email": "admin@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "admin",
+  "avatarURL": "",
+  "createdAt": {
+    "$date": "2025-10-25T09:15:45.064Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T09:15:45.064Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "username": "seller1",
+  "email": "selle1@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "seller",
+  "avatarURL": "",
+  "createdAt": {
+    "$date": "2025-10-27T09:14:58.736Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:30:11.325Z"
+  },
+  "__v": 0,
+  "store": {
+    "$oid": "68ff38717262093f31942ea4"
+  }
+},
+{
+  "_id": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "username": "dinhtu",
+  "email": "buyer1@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "buyer",
+  "avatarURL": "",
+  "createdAt": {
+    "$date": "2025-10-30T06:43:26.423Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:43:26.423Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "username": "longnguyen",
+  "email": "nguyenquoclong27092003@gmail.com",
+  "password": "$2b$10$g3Szl.w5fzTl5mCRJBm/AeBrGH.o2x1CHwqjAl75fHgjSv0ru31ku",
+  "role": "buyer",
+  "avatarURL": "",
+  "createdAt": {
+    "$date": "2025-12-11T03:56:45.436Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T03:56:45.436Z"
+  },
+  "__v": 0
+}]

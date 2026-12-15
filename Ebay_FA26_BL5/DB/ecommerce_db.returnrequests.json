@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "68fcda6afb73ecdec2e68f3c"
+  },
+  "order": {
+    "$oid": "68fcd7b180fb94a0f9d2d34f"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "reason": "sản phẩm lỗi",
+  "status": "completed",
+  "createdAt": {
+    "$date": "2025-10-25T14:10:50.997Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-27T08:18:55.477Z"
+  },
+  "__v": 0,
+  "resolutionNotes": "approved"
+},
+{
+  "_id": {
+    "$oid": "690061eb01c4144a6fbd2a66"
+  },
+  "order": {
+    "$oid": "68fcf8487fc1192888f026ec"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "reason": "Không hợp",
+  "status": "processing",
+  "createdAt": {
+    "$date": "2025-10-28T06:25:47.435Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-28T06:26:50.784Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692d3377caab79ad49fd2012"
+  },
+  "order": {
+    "$oid": "6903097fb8b3f17f654a264c"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "reason": "lỗi ",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2025-12-01T06:19:35.919Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:19:35.919Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694246571e3740cc256b82f2"
+  },
+  "order": {
+    "$oid": "694246071e3740cc256b829d"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "product": {
+    "$oid": "68ff3aae7262093f31942f01"
+  },
+  "reason": "như lồn",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2025-12-17T05:57:43.576Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T05:57:43.576Z"
+  },
+  "__v": 0
+}]

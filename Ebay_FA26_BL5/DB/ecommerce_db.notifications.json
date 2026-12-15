@@ -1,0 +1,1668 @@
+[{
+  "_id": {
+    "$oid": "68fcf32a86ed6a3d617bc6f2"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf2 của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcf2128af9f91586de1d2a",
+  "isRead": false,
+  "createdAt": {
+    "$date": "2025-10-25T15:56:26.100Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T15:56:26.100Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf3e33c337a97faaca86f"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcda của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcda95fb73ecdec2e68fb9",
+  "isRead": false,
+  "createdAt": {
+    "$date": "2025-10-25T15:59:31.912Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T15:59:31.912Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf5285e6257b46593687f"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf2 của bạn đã được cập nhật trạng thái thành: processing.",
+  "link": "/orders/68fcf2128af9f91586de1d2a",
+  "isRead": false,
+  "createdAt": {
+    "$date": "2025-10-25T16:04:56.371Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:04:56.371Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf53a5e6257b46593688a"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf1 của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcf1ea8af9f91586de1cca",
+  "isRead": false,
+  "createdAt": {
+    "$date": "2025-10-25T16:05:14.859Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:05:14.859Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9123f76a4521ada956b"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #68fcf9 từ buyer@gmail.com!",
+  "link": "/admin/orders/68fcf9123f76a4521ada9568",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:21:38.992Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:21:38.992Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9123f76a4521ada956d"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf9 của bạn đã được đặt thành công!",
+  "link": "/orders/68fcf9123f76a4521ada9568",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:21:38.994Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:21:38.994Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9423f76a4521ada95a3"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #68fcf9 từ buyer@gmail.com!",
+  "link": "/admin/orders/68fcf9423f76a4521ada95a0",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:22:26.490Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:22:26.490Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcf9423f76a4521ada95a5"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf9 của bạn đã được đặt thành công!",
+  "link": "/orders/68fcf9423f76a4521ada95a0",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:22:26.492Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:22:26.492Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa033f76a4521ada95d5"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #68fcfa từ buyer@gmail.com!",
+  "link": "/admin/orders/68fcfa033f76a4521ada95d2",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:39.601Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:39.601Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa033f76a4521ada95d7"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcfa của bạn đã được đặt thành công!",
+  "link": "/orders/68fcfa033f76a4521ada95d2",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:39.602Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:39.602Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa0a3f76a4521ada95fb"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #68fcfa từ buyer@gmail.com!",
+  "link": "/admin/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:46.525Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:46.525Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa0a3f76a4521ada95fd"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcfa của bạn đã được đặt thành công!",
+  "link": "/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:46.527Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:46.527Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa143f76a4521ada9617"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcfa của bạn đã được cập nhật trạng thái thành: processing.",
+  "link": "/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:56.480Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:56.480Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa143f76a4521ada9619"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Trạng thái đơn hàng #68fcfa đã được cập nhật thành: processing.",
+  "link": "/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:56.482Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:56.482Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa173f76a4521ada9624"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcfa của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcfa033f76a4521ada95d2",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:59.959Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:59.959Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa173f76a4521ada9626"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Trạng thái đơn hàng #68fcfa đã được cập nhật thành: shipped.",
+  "link": "/orders/68fcfa033f76a4521ada95d2",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:25:59.960Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:25:59.960Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa2b3f76a4521ada963b"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcfa của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:26:19.988Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:26:19.988Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa2b3f76a4521ada963d"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Trạng thái đơn hàng #68fcfa đã được cập nhật thành: shipped.",
+  "link": "/orders/68fcfa0a3f76a4521ada95f8",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:26:19.989Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:26:19.989Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa959c292ddd8fab7d7f"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf8 của bạn đã được cập nhật trạng thái thành: processing.",
+  "link": "/orders/68fcf88ff743b41e39ab787c",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:28:05.536Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:28:05.536Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa959c292ddd8fab7d81"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Trạng thái đơn hàng #68fcf8 đã được cập nhật thành: processing.",
+  "link": "/orders/68fcf88ff743b41e39ab787c",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:28:05.539Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:28:05.539Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa989c292ddd8fab7d8c"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #68fcf9 của bạn đã được cập nhật trạng thái thành: shipped.",
+  "link": "/orders/68fcf9123f76a4521ada9568",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:28:08.787Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:28:08.787Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfa989c292ddd8fab7d8e"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Trạng thái đơn hàng #68fcf9 đã được cập nhật thành: shipped.",
+  "link": "/orders/68fcf9123f76a4521ada9568",
+  "isRead": false,
+  "type": "order",
+  "createdAt": {
+    "$date": "2025-10-25T16:28:08.788Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:28:08.788Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfc2ad495a2f7bd75de27"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #68fcf9 đã cập nhật thành: processing.",
+  "link": "/orders/68fcf9123f76a4521ada9568",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-25T16:34:50.903Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:34:50.903Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fcfc2fd495a2f7bd75de32"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #68fcf8 đã cập nhật thành: shipped.",
+  "link": "/orders/68fcf8487fc1192888f026ec",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-25T16:34:55.411Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-25T16:34:55.411Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ff2ae6f54dbdeded9c77d6"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Yêu cầu hoàn trả cho đơn hàng #68fcd7 đã được cập nhật thành: processing.",
+  "link": "/return-history",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-27T08:18:46.854Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-27T08:18:46.854Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ff2aeff54dbdeded9c77ed"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Yêu cầu hoàn trả cho đơn hàng #68fcd7 đã được cập nhật thành: completed.",
+  "link": "/return-history",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-27T08:18:55.478Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-27T08:18:55.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6900622401c4144a6fbd2aa5"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Yêu cầu hoàn trả cho đơn hàng #68fcf8 đã được cập nhật thành: approved.",
+  "link": "/return-history",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-28T06:26:44.474Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-28T06:26:44.474Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6900622a01c4144a6fbd2ab3"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Yêu cầu hoàn trả cho đơn hàng #68fcf8 đã được cập nhật thành: processing.",
+  "link": "/return-history",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-28T06:26:50.786Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-28T06:26:50.786Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d4fc99581449833ee82b"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901d4 của bạn đã được đặt thành công!",
+  "link": "/orders/6901d4fc99581449833ee828",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:49:00.474Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:49:00.474Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d4fc99581449833ee82d"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901d4 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:49:00.475Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:49:00.475Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d4fc99581449833ee82f"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #6901d4 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:49:00.477Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:49:00.477Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d6c8ff9f105da2700f4a"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901d6 của bạn đã được đặt thành công!",
+  "link": "/orders/6901d6c8ff9f105da2700f47",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:56:40.626Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:56:40.626Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d6c8ff9f105da2700f4c"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901d6 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:56:40.628Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:56:40.628Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d7094d7e76fd7d63d78a"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901d7 của bạn đã được đặt thành công!",
+  "link": "/orders/6901d7094d7e76fd7d63d787",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:57:45.159Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:57:45.159Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901d7094d7e76fd7d63d78c"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901d7 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T08:57:45.161Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T08:57:45.161Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e5e5791976fdca9fb612"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901e5 của bạn đã được đặt thành công!",
+  "link": "/orders/6901e5e5791976fdca9fb60f",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:01:09.996Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:01:09.996Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e5e5791976fdca9fb614"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #6901e5 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:01:09.999Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:01:09.999Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e688791976fdca9fb657"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901e6 của bạn đã được đặt thành công!",
+  "link": "/orders/6901e688791976fdca9fb654",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:03:52.236Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:03:52.236Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e688791976fdca9fb659"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #6901e6 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:03:52.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:03:52.238Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e702791976fdca9fb67e"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901e7 của bạn đã được đặt thành công!",
+  "link": "/orders/6901e702791976fdca9fb67b",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:05:54.199Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:05:54.199Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e702791976fdca9fb680"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #6901e7 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:05:54.202Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:05:54.202Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e7a4d333d9643d1d73c4"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901e7 của bạn đã được đặt thành công!",
+  "link": "/orders/6901e7a4d333d9643d1d73c1",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:08:36.792Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:08:36.792Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901e7a4d333d9643d1d73c6"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #6901e7 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:08:36.794Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:08:36.794Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ec3ede09920179349f9a"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901ec của bạn đã được đặt thành công!",
+  "link": "/orders/6901ec3ede09920179349f97",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:28:14.998Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:28:14.998Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ec3fde09920179349f9c"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901ec từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:28:15.001Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:28:15.001Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901edef564234f64cdb85e6"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901ed đã được đặt thành công!",
+  "link": "/orders/6901edef564234f64cdb85e3",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:35:27.437Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:35:27.437Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901edef564234f64cdb85e8"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901ed từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:35:27.442Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:35:27.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ee17564234f64cdb860e"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #6901ee đã được đặt thành công!",
+  "link": "/orders/6901ee17564234f64cdb860b",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:36:07.442Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:36:07.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901ee17564234f64cdb8610"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #6901ee từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T10:36:07.446Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T10:36:07.446Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020a5b2c2af1cd25ae4740"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #69020a đã được đặt thành công!",
+  "link": "/orders/69020a5b2c2af1cd25ae473d",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:36:43.249Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:36:43.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020a5b2c2af1cd25ae4742"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #69020a từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:36:43.271Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:36:43.271Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020adb2c2af1cd25ae4773"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #69020a đã được đặt thành công!",
+  "link": "/orders/69020adb2c2af1cd25ae4770",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:38:51.849Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:38:51.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020adb2c2af1cd25ae4775"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #69020a từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:38:51.852Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:38:51.852Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c206594696f126462cf"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #69020c đã được đặt thành công!",
+  "link": "/orders/69020c206594696f126462cc",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:44:16.595Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:44:16.595Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c206594696f126462d1"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #69020c từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:44:16.601Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:44:24.795Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c836594696f126462fa"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #69020c đã được đặt thành công!",
+  "link": "/orders/69020c836594696f126462f7",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:45:55.664Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:45:55.664Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020c836594696f126462fc"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #69020c từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:45:55.666Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:45:55.666Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020e876594696f12646372"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #69020e đã được đặt thành công!",
+  "link": "/orders/69020e876594696f1264636f",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:54:31.683Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:54:31.683Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69020e876594696f12646374"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #69020e từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-29T12:54:31.686Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-29T12:54:31.686Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903088c6369caf4c6b0b984"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Đơn hàng #690308 đã được đặt thành công!",
+  "link": "/orders/6903088c6369caf4c6b0b981",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:41:16.511Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:16.511Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903088c6369caf4c6b0b986"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #690308 từ Christ.",
+  "link": "/dashboard/orders",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:41:16.532Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:20.063Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690308946369caf4c6b0b999"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #690308 đã cập nhật thành: processing.",
+  "link": "/orders/6903088c6369caf4c6b0b981",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:41:24.615Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:24.615Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903089e6369caf4c6b0b9a5"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #690308 đã cập nhật thành: shipped.",
+  "link": "/orders/6903088c6369caf4c6b0b981",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:41:34.026Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:41:44.299Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69030934b8b3f17f654a25be"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Đơn hàng #690309 đã được đặt thành công!",
+  "link": "/orders/69030934b8b3f17f654a25bb",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:04.723Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:04.723Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69030934b8b3f17f654a25c0"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #690309 từ dinhtu.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:04.727Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:04.727Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903094fb8b3f17f654a25f3"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Đơn hàng #690309 đã được đặt thành công!",
+  "link": "/orders/6903094fb8b3f17f654a25f0",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:31.711Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:31.711Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903094fb8b3f17f654a25f5"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #690309 từ dinhtu.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:44:31.715Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:44:31.715Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903097fb8b3f17f654a264f"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Đơn hàng #690309 đã được đặt thành công!",
+  "link": "/orders/6903097fb8b3f17f654a264c",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:19.584Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:46:28.761Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903097fb8b3f17f654a2651"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #690309 từ dinhtu.",
+  "link": "/dashboard/orders",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:19.586Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:45:29.717Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6903098db8b3f17f654a2664"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Trạng thái đơn hàng #690309 đã cập nhật thành: processing.",
+  "link": "/orders/6903097fb8b3f17f654a264c",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:33.523Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:46:27.869Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69030990b8b3f17f654a2670"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Trạng thái đơn hàng #690309 đã cập nhật thành: shipped.",
+  "link": "/orders/6903097fb8b3f17f654a264c",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-10-30T06:45:36.644Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-30T06:45:38.573Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692993d02cee5c67313eebc7"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #69020c đã cập nhật thành: processing.",
+  "link": "/orders/69020c206594696f126462cc",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-11-28T12:21:36.218Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:21:36.218Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692993d62cee5c67313eebdc"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #69020c đã cập nhật thành: shipped.",
+  "link": "/orders/69020c206594696f126462cc",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-11-28T12:21:42.163Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:21:42.163Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692993dd2cee5c67313eebf1"
+  },
+  "user": {
+    "$oid": "68fc9530366036ad1e9dfcee"
+  },
+  "message": "Trạng thái đơn hàng #69020c đã cập nhật thành: processing.",
+  "link": "/orders/69020c206594696f126462cc",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-11-28T12:21:49.577Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-28T12:21:49.577Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692d3340caab79ad49fd1fa3"
+  },
+  "user": {
+    "$oid": "6903090eb8b3f17f654a258f"
+  },
+  "message": "Đơn hàng #692d33 đã được đặt thành công!",
+  "link": "/orders/692d3340caab79ad49fd1fa0",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-01T06:18:40.739Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:18:47.576Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692d3340caab79ad49fd1fa5"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #692d33 từ dinhtu.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-01T06:18:40.768Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:18:40.768Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692d3340caab79ad49fd1fa7"
+  },
+  "user": {
+    "$oid": "68ff38127262093f31942e56"
+  },
+  "message": "Bạn có đơn hàng mới #692d33 từ dinhtu.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-01T06:18:40.771Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-01T06:18:40.771Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a43d8933485fe43c1e031"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #693a43 đã được đặt thành công!",
+  "link": "/orders/693a43d8933485fe43c1e02e",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:08:56.091Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:09:01.683Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a43d8933485fe43c1e033"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #693a43 từ longnguyen.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:08:56.094Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:08:56.094Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4704933485fe43c1e138"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #693a47 đã được đặt thành công!",
+  "link": "/orders/693a4704933485fe43c1e135",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:22:28.772Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:22:37.071Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4704933485fe43c1e13a"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #693a47 từ longnguyen.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:22:28.773Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:22:28.773Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4745933485fe43c1e185"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #693a47 đã được đặt thành công!",
+  "link": "/orders/693a4745933485fe43c1e182",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:23:33.011Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:24:08.534Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a4745933485fe43c1e187"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #693a47 từ longnguyen.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:23:33.013Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:23:33.013Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a485f933485fe43c1e202"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #693a48 đã được đặt thành công!",
+  "link": "/orders/693a485f933485fe43c1e1ff",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:28:15.709Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:29:03.749Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a485f933485fe43c1e204"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #693a48 từ longnguyen.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:28:15.711Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:28:15.711Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a48e8933485fe43c1e25b"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #693a48 đã được đặt thành công!",
+  "link": "/orders/693a48e8933485fe43c1e258",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:30:32.846Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-16T03:36:39.551Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693a48e8933485fe43c1e25d"
+  },
+  "user": {
+    "$oid": "68fc8a2bfaa3218eb2647100"
+  },
+  "message": "Bạn có đơn hàng mới #693a48 từ longnguyen.",
+  "link": "/dashboard/orders",
+  "isRead": false,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-11T04:30:32.847Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T04:30:32.847Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6942462d1e3740cc256b82a7"
+  },
+  "user": {
+    "$oid": "693a40fd933485fe43c1dfc2"
+  },
+  "message": "Đơn hàng #694246 đã được đặt thành công!",
+  "link": "/orders/694246071e3740cc256b829d",
+  "isRead": true,
+  "type": "general",
+  "createdAt": {
+    "$date": "2025-12-17T05:57:01.540Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T05:57:28.147Z"
+  },
+  "__v": 0
+}]

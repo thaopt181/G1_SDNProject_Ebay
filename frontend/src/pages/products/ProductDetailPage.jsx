@@ -1,24 +1,45 @@
 /**
  * THÀNH VIÊN 2 - HÀ | FR14 - Trang chi tiết sản phẩm: ảnh, tên, giá, mô tả, tồn kho, người bán
+ * TV3 (Minh) - FR16: chọn số lượng + thêm vào giỏ hàng / mua ngay
  */
 import { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
-import { Alert, Badge, Card, Col, Image, Row } from 'react-bootstrap';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Alert, Badge, Button, Card, Col, Image, Row } from 'react-bootstrap';
 import { productApi } from '../../api/products';
+import { useCart } from '../../context/CartContext';
 import Loading from '../../components/Loading';
 import StarRating from '../../components/StarRating';
+import QuantityInput from '../../components/QuantityInput';
 import { formatDate, formatPrice, imageUrl } from '../../utils/format';
 
 export default function ProductDetailPage() {
     const { id } = useParams();
+    const navigate = useNavigate();
+    const { addItem } = useCart();
     const [product, setProduct] = useState(null);
     const [error, setError] = useState(null);
     const [activeImage, setActiveImage] = useState(0);
+    const [quantity, setQuantity] = useState(1);
+    const [cartMsg, setCartMsg] = useState(null);
+
+    // TV3 - FR16: thêm vào giỏ (buyNow = true -> chuyển luôn tới giỏ hàng)
+    const onAddToCart = async (buyNow = false) => {
+        setCartMsg(null);
+        try {
+            const message = await addItem(product, quantity);
+            if (buyNow) navigate('/cart');
+            else setCartMsg({ variant: 'success', text: message });
+        } catch (err) {
+            setCartMsg({ variant: 'danger', text: err.message });
+        }
+    };
 
     useEffect(() => {
         setProduct(null);
         setError(null);
         setActiveImage(0);
+        setQuantity(1);
+        setCartMsg(null);
         productApi
             .getById(id)
             .then((res) => setProduct(res.data))
@@ -75,6 +96,22 @@ export default function ProductDetailPage() {
                             <Badge bg="secondary">Hết hàng</Badge>
                         )}
                     </div>
+
+                    {/* ===== TV3: chọn số lượng + thêm vào giỏ ===== */}
+                    {product.stock > 0 && (
+                        <div className="d-flex flex-wrap align-items-center gap-2 mb-3">
+                            <QuantityInput value={quantity} onChange={setQuantity} max={Math.min(product.stock, 99)} size="md" />
+                            <Button variant="outline-primary" onClick={() => onAddToCart(false)}>
+                                Thêm vào giỏ hàng
+                            </Button>
+                            <Button onClick={() => onAddToCart(true)}>Mua ngay</Button>
+                        </div>
+                    )}
+                    {cartMsg && (
+                        <Alert variant={cartMsg.variant} className="py-2">
+                            {cartMsg.text} {cartMsg.variant === 'success' && <Link to="/cart">Xem giỏ hàng</Link>}
+                        </Alert>
+                    )}
 
                     {/* ===== Người bán ===== */}
                     {product.seller && (

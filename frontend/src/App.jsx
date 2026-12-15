@@ -7,6 +7,7 @@ import Layout from './components/Layout';
 import ProtectedRoute from './components/ProtectedRoute';
 import NotFoundPage from './pages/NotFoundPage';
 import { AuthProvider } from './context/AuthContext';
+import { CartProvider } from './context/CartContext';
 
 // TV1 - Cường
 import RegisterPage from './pages/auth/RegisterPage';
@@ -17,28 +18,36 @@ import ChangePasswordPage from './pages/auth/ChangePasswordPage';
 // TV2 - Hà
 import ProductListPage from './pages/products/ProductListPage';
 import ProductDetailPage from './pages/products/ProductDetailPage';
+// TV3 - Hoàng Minh
+import CartPage from './pages/cart/CartPage';
+import AddressPage from './pages/address/AddressPage';
 
 export default function App() {
     return (
         <AuthProvider>
-            <Routes>
-                <Route element={<Layout />}>
-                    {/* ===== Trang công khai ===== */}
-                    <Route index element={<ProductListPage />} />
-                    <Route path="/products/:id" element={<ProductDetailPage />} />
-                    <Route path="/register" element={<RegisterPage />} />
-                    <Route path="/login" element={<LoginPage />} />
-                    <Route path="/verify-email" element={<VerifyEmailPage />} />
+            {/* CartProvider nằm trong AuthProvider vì cần biết user để chọn giỏ local / server */}
+            <CartProvider>
+                <Routes>
+                    <Route element={<Layout />}>
+                        {/* ===== Trang công khai ===== */}
+                        <Route index element={<ProductListPage />} />
+                        <Route path="/products/:id" element={<ProductDetailPage />} />
+                        <Route path="/cart" element={<CartPage />} />
+                        <Route path="/register" element={<RegisterPage />} />
+                        <Route path="/login" element={<LoginPage />} />
+                        <Route path="/verify-email" element={<VerifyEmailPage />} />
 
-                    {/* ===== Trang cần đăng nhập ===== */}
-                    <Route element={<ProtectedRoute />}>
-                        <Route path="/profile" element={<ProfilePage />} />
-                        <Route path="/change-password" element={<ChangePasswordPage />} />
+                        {/* ===== Trang cần đăng nhập ===== */}
+                        <Route element={<ProtectedRoute />}>
+                            <Route path="/profile" element={<ProfilePage />} />
+                            <Route path="/change-password" element={<ChangePasswordPage />} />
+                            <Route path="/addresses" element={<AddressPage />} />
+                        </Route>
+
+                        <Route path="*" element={<NotFoundPage />} />
                     </Route>
-
-                    <Route path="*" element={<NotFoundPage />} />
-                </Route>
-            </Routes>
+                </Routes>
+            </CartProvider>
         </AuthProvider>
     );
 }

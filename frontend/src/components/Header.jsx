@@ -2,14 +2,17 @@
  * PHẦN CHUNG - Thanh điều hướng
  *  - TV1 (Cường): menu tài khoản (đăng nhập / đăng ký / hồ sơ / đăng xuất)
  *  - TV2 (Hà): ô tìm kiếm sản phẩm (FR10)
+ *  - TV3 (Minh): biểu tượng giỏ hàng + số lượng, menu Địa chỉ
  */
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useNavigate, useSearchParams } from 'react-router-dom';
-import { Button, Container, Form, InputGroup, Nav, Navbar, NavDropdown } from 'react-bootstrap';
+import { Badge, Button, Container, Form, InputGroup, Nav, Navbar, NavDropdown } from 'react-bootstrap';
 import { useAuth } from '../context/AuthContext';
+import { useCart } from '../context/CartContext';
 
 export default function Header() {
     const { user, logout } = useAuth();
+    const { cart } = useCart();
     const navigate = useNavigate();
     const [searchParams] = useSearchParams();
     const [keyword, setKeyword] = useState(searchParams.get('keyword') || '');
@@ -47,6 +50,15 @@ export default function Header() {
                         </InputGroup>
                     </Form>
                     <Nav className="ms-auto align-items-lg-center gap-lg-2">
+                        {/* TV3: giỏ hàng (hiện cả khi chưa đăng nhập - giỏ local) */}
+                        <Nav.Link as={NavLink} to="/cart">
+                            🛒 Giỏ hàng{' '}
+                            {cart.totalQuantity > 0 && (
+                                <Badge bg="danger" pill>
+                                    {cart.totalQuantity}
+                                </Badge>
+                            )}
+                        </Nav.Link>
                         {user ? (
                             <NavDropdown title={`Xin chào, ${user.username}`} align="end">
                                 <NavDropdown.Item as={NavLink} to="/profile">
@@ -54,6 +66,9 @@ export default function Header() {
                                 </NavDropdown.Item>
                                 <NavDropdown.Item as={NavLink} to="/change-password">
                                     Đổi mật khẩu
+                                </NavDropdown.Item>
+                                <NavDropdown.Item as={NavLink} to="/addresses">
+                                    Địa chỉ giao hàng
                                 </NavDropdown.Item>
                                 <NavDropdown.Divider />
                                 <NavDropdown.Item onClick={onLogout}>Đăng xuất</NavDropdown.Item>

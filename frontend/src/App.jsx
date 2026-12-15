@@ -21,6 +21,10 @@ import ProductDetailPage from './pages/products/ProductDetailPage';
 // TV3 - Hoàng Minh
 import CartPage from './pages/cart/CartPage';
 import AddressPage from './pages/address/AddressPage';
+// TV4 - Hiếu
+import CheckoutPage from './pages/checkout/CheckoutPage';
+import PaypalMockPage from './pages/checkout/PaypalMockPage';
+import OrderSuccessPage from './pages/checkout/OrderSuccessPage';
 // TV6 - Thảo
 import NotificationPage from './pages/notifications/NotificationPage';
 
@@ -44,6 +48,9 @@ export default function App() {
                             <Route path="/profile" element={<ProfilePage />} />
                             <Route path="/change-password" element={<ChangePasswordPage />} />
                             <Route path="/addresses" element={<AddressPage />} />
+                            <Route path="/checkout" element={<CheckoutPage />} />
+                            <Route path="/paypal/checkout/:paymentId" element={<PaypalMockPage />} />
+                            <Route path="/order-success/:id" element={<OrderSuccessPage />} />
                             <Route path="/notifications" element={<NotificationPage />} />
                         </Route>
 

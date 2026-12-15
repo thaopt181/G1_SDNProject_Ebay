@@ -21,6 +21,8 @@ import ProductDetailPage from './pages/products/ProductDetailPage';
 // TV3 - Hoàng Minh
 import CartPage from './pages/cart/CartPage';
 import AddressPage from './pages/address/AddressPage';
+// TV6 - Thảo
+import NotificationPage from './pages/notifications/NotificationPage';
 
 export default function App() {
     return (
@@ -42,6 +44,7 @@ export default function App() {
                             <Route path="/profile" element={<ProfilePage />} />
                             <Route path="/change-password" element={<ChangePasswordPage />} />
                             <Route path="/addresses" element={<AddressPage />} />
+                            <Route path="/notifications" element={<NotificationPage />} />
                         </Route>
 
                         <Route path="*" element={<NotFoundPage />} />

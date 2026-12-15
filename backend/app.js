@@ -61,6 +61,8 @@ app.use('/api/products', require('./routes/productRoutes')); // TV2 - Hà (+ rev
 app.use('/api/categories', require('./routes/categoryRoutes')); // TV2 - Hà
 app.use('/api/cart', require('./routes/cartRoutes')); // TV3 - Hoàng Minh
 app.use('/api/addresses', require('./routes/addressRoutes')); // TV3 - Hoàng Minh
+app.use('/api/coupons', require('./routes/couponRoutes')); // TV6 - Thảo
+app.use('/api/notifications', require('./routes/notificationRoutes')); // TV6 - Thảo
 
 // ===== 7. Production: phục vụ luôn bản build React (frontend/dist) =====
 const clientDist = path.join(__dirname, '..', 'frontend', 'dist');

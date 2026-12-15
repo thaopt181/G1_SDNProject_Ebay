@@ -3,21 +3,45 @@
  *  - TV1 (Cường): menu tài khoản (đăng nhập / đăng ký / hồ sơ / đăng xuất)
  *  - TV2 (Hà): ô tìm kiếm sản phẩm (FR10)
  *  - TV3 (Minh): biểu tượng giỏ hàng + số lượng, menu Địa chỉ
+ *  - TV6 (Thảo): chuông thông báo + số chưa đọc (FR45)
  */
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { Badge, Button, Container, Form, InputGroup, Nav, Navbar, NavDropdown } from 'react-bootstrap';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
+import { notificationApi } from '../api/engagement';
 
 export default function Header() {
     const { user, logout } = useAuth();
     const { cart } = useCart();
     const navigate = useNavigate();
+    const location = useLocation();
     const [searchParams] = useSearchParams();
     const [keyword, setKeyword] = useState(searchParams.get('keyword') || '');
+    const [unread, setUnread] = useState(0);
 
     useEffect(() => setKeyword(searchParams.get('keyword') || ''), [searchParams]);
+
+    // TV6 - FR45: lấy số thông báo chưa đọc khi đổi trang, mỗi 60 giây, và khi trang Thông báo báo thay đổi
+    useEffect(() => {
+        if (!user) {
+            setUnread(0);
+            return undefined;
+        }
+        const fetchUnread = () =>
+            notificationApi
+                .list({ limit: 1 })
+                .then((res) => setUnread(res.data.unreadCount))
+                .catch(() => {});
+        fetchUnread();
+        const timer = setInterval(fetchUnread, 60000);
+        window.addEventListener('notifications:changed', fetchUnread);
+        return () => {
+            clearInterval(timer);
+            window.removeEventListener('notifications:changed', fetchUnread);
+        };
+    }, [user, location.pathname]);
 
     // TV2 - FR10: tìm kiếm -> chuyển về trang danh sách với ?keyword=
     const onSearch = (e) => {
@@ -59,6 +83,16 @@ export default function Header() {
                                 </Badge>
                             )}
                         </Nav.Link>
+                        {user && (
+                            <Nav.Link as={NavLink} to="/notifications">
+                                🔔 Thông báo{' '}
+                                {unread > 0 && (
+                                    <Badge bg="danger" pill>
+                                        {unread}
+                                    </Badge>
+                                )}
+                            </Nav.Link>
+                        )}
                         {user ? (
                             <NavDropdown title={`Xin chào, ${user.username}`} align="end">
                                 <NavDropdown.Item as={NavLink} to="/profile">

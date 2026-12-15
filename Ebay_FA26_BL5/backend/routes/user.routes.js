@@ -16,6 +16,9 @@ router.post('/register', userController.registerUser);
 
 // POST /api/users/login (TÍNH NĂNG MỚI)
 router.post('/login', userController.loginUser);
+router.post('/forgot-password', userController.forgotPassword);
+router.post('/verify-reset-otp', userController.verifyResetOtp);
+router.post('/reset-password', userController.resetPassword);
 router.put('/profile', protect, updateMyProfile);
 
 // --- Admin Routes ---

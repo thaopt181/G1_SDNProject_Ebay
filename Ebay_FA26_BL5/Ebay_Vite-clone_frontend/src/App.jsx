@@ -2,6 +2,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Index from './pages/index';
 import LoginPage from './pages/LoginPage';
+import ForgotPasswordPage from './pages/ForgotPasswordPage';
 import ProfilePage from './pages/Profile';
 import FilterProduct from './pages/FilterProduct'
 import { ToastContainer } from 'react-toastify';
@@ -28,6 +29,7 @@ function App() {
         {/* Truyền prop initialMode để xác định tab mặc định */}
         <Route path="/login" element={<LoginPage initialMode="login" />} />
         <Route path="/register" element={<LoginPage initialMode="register" />} />
+        <Route path="/forgot-password" element={<ForgotPasswordPage />} />
         <Route path ="/all-products" element={<FilterProduct/>}/>
         <Route path="/product/:id" element={<ProductDetail />} />
         <Route path="/detail/checkout" element={<ProtectedRoute><CheckoutPage /></ProtectedRoute>} />

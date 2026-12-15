@@ -37,6 +37,19 @@ const UserSchema = new mongoose.Schema({
         type: mongoose.Schema.Types.ObjectId,
         ref: 'Store'
     },
+    resetPasswordOtpHash: {
+        type: String,
+        select: false
+    },
+    resetPasswordExpires: {
+        type: Date,
+        select: false
+    },
+    resetPasswordAttempts: {
+        type: Number,
+        default: 0,
+        select: false
+    },
 },
  {
     timestamps: true 

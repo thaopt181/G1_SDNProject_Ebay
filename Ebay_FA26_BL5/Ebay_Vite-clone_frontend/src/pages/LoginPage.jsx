@@ -161,7 +161,7 @@ const LoginPage = ({ initialMode = 'login' }) => {
                </p>
             ) : (
               <div className="text-center mt-2">
-                 <a href="#" className="text-[#0654ba] text-sm font-bold hover:underline">Forgot password?</a>
+                 <Link to="/forgot-password" className="text-[#0654ba] text-sm font-bold hover:underline">Forgot password?</Link>
               </div>
             )}
 

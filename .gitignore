@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+dist/
+build/
+coverage/
+
+# Backend runtime
+backend/logs/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/cert/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -93,6 +93,28 @@ Khi chưa cấu hình SMTP, API đăng ký sẽ trả thêm trường `devVerify
 
 Dữ liệu mẫu có thêm 1 sản phẩm hết hàng (stock 0) và 1 sản phẩm chỉ còn 2 cái để test kiểm tra tồn kho.
 
+### Dùng chung 1 database cho cả nhóm (MongoDB Atlas)
+
+Mặc định mỗi máy dùng MongoDB local riêng. Muốn cả nhóm thấy cùng một dữ liệu thì dùng MongoDB Atlas (miễn phí):
+
+1. **Một người (trưởng nhóm)** tạo cluster **M0 Free** trên https://cloud.mongodb.com.
+2. **Database Access** → tạo user (VD `g1_team`) với quyền *Read and write to any database*.
+3. **Network Access** → *Add IP Address* → `0.0.0.0/0` (cho phép mọi máy; chỉ dùng cho bài tập).
+4. **Connect → Drivers** → copy chuỗi kết nối, **thêm tên DB `/ebay_buyer_g1` trước dấu `?`**:
+   ```
+   mongodb+srv://g1_team:<mật khẩu>@cluster0.xxxxx.mongodb.net/ebay_buyer_g1?retryWrites=true&w=majority
+   ```
+5. Gửi chuỗi này cho nhóm **qua tin nhắn riêng** (không commit lên git). Mỗi người dán vào `MONGO_URI` trong `backend/.env`.
+6. **Chỉ một người** chạy seed một lần: `npm run seed -- --force`
+   (với DB không phải local, seed bắt buộc có `--force` để tránh lỡ tay xoá dữ liệu cả nhóm).
+
+Lưu ý:
+- Ảnh sản phẩm mẫu (`backend/uploads/products/`) đã có sẵn trong git nên máy nào cũng hiển thị được.
+  Avatar người dùng tự upload thì chỉ nằm trên máy upload.
+- `npm run smoke` dùng DB riêng `ebay_buyer_g1_smoke` (tự xoá sau khi chạy), không đụng DB chung;
+  nhưng chạy với Atlas sẽ chậm → nên chạy smoke với DB local.
+- Mật khẩu có ký tự đặc biệt (`@ : / ? #`) phải mã hoá URL (VD `@` → `%40`), hoặc đặt mật khẩu chỉ gồm chữ + số.
+
 ## 5. Danh sách API (prefix `/api`)
 
 **TV1 – Cường**

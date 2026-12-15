@@ -15,6 +15,11 @@ process.env.RATE_LIMIT_MAX = '100000';
 process.env.AUTH_RATE_LIMIT_MAX = '100000';
 const baseUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/ebay_buyer_g1';
 process.env.MONGO_URI = baseUri.replace(/(\/[^/?]+)(\?|$)/, '$1_smoke$2');
+// URI không có tên DB -> không tách được DB riêng -> dừng, tránh xoá nhầm DB thật
+if (process.env.MONGO_URI === baseUri || !/_smoke(\?|$)/.test(process.env.MONGO_URI)) {
+    console.error('MONGO_URI phải có tên database (VD: .../ebay_buyer_g1?...) để smoke test dùng DB riêng.');
+    process.exit(1);
+}
 process.env.JWT_SECRET = process.env.JWT_SECRET || 'smoke-test-secret';
 
 const mongoose = require('mongoose');
@@ -54,8 +59,8 @@ const createClient = (base) => {
 };
 
 const run = async () => {
-    console.log('Smoke DB:', process.env.MONGO_URI);
-    execFileSync(process.execPath, [path.join(__dirname, '..', 'seed', 'seed.js')], { env: process.env, stdio: 'ignore' });
+    console.log('Smoke DB:', process.env.MONGO_URI.replace(/\/\/.*@/, '//***@'));
+    execFileSync(process.execPath, [path.join(__dirname, '..', 'seed', 'seed.js'), '--force'], { env: process.env, stdio: 'ignore' });
 
     const app = require('../app');
     await mongoose.connect(process.env.MONGO_URI);

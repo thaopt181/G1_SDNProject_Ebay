@@ -2,6 +2,7 @@
  * PHẦN CHUNG - Script tạo dữ liệu mẫu:  npm run seed
  *
  * CẢNH BÁO: XOÁ TOÀN BỘ dữ liệu trong database MONGO_URI rồi tạo lại.
+ * DB không phải local (VD: Atlas dùng chung) phải chạy: npm run seed -- --force
  *
  * Tạo:
  *  - Tài khoản: buyer (đã xác nhận), buyer chưa xác nhận email, 3 seller
@@ -134,8 +135,16 @@ const createOrder = async ({ buyer, address, lines, status, paymentMethod, daysB
 };
 
 const run = async () => {
+    // DB dùng chung (Atlas...) -> bắt buộc thêm --force để tránh lỡ tay xoá dữ liệu của cả nhóm
+    const isLocal = /\/\/(localhost|127\.0\.0\.1)[:/]/.test(process.env.MONGO_URI || '');
+    if (!isLocal && !process.argv.includes('--force')) {
+        console.error('MONGO_URI không phải DB local -> seed sẽ XOÁ dữ liệu của cả nhóm.');
+        console.error('Nếu chắc chắn, chạy: npm run seed -- --force');
+        process.exit(1);
+    }
+
     await mongoose.connect(process.env.MONGO_URI);
-    console.log('Connected:', process.env.MONGO_URI);
+    console.log('Connected:', process.env.MONGO_URI.replace(/\/\/.*@/, '//***@')); // không in mật khẩu
 
     // 1. Xoá dữ liệu cũ + đồng bộ index
     const models = [User, Category, Product, Inventory, Cart, Address, Order, OrderItem, Payment, Coupon, Review, Notification, ReturnRequest];

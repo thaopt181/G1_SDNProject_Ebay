@@ -64,6 +64,7 @@ app.use('/api/addresses', require('./routes/addressRoutes')); // TV3 - Hoàng Mi
 app.use('/api/orders', require('./routes/orderRoutes')); // TV4 - Hiếu (+ lịch sử đơn của TV5)
 app.use('/api/payments', require('./routes/paymentRoutes')); // TV4 - Hiếu
 app.use('/api/returns', require('./routes/returnRoutes')); // TV5 - Bình
+app.use('/api/reviews', require('./routes/reviewRoutes')); // TV6 - Thảo
 app.use('/api/coupons', require('./routes/couponRoutes')); // TV6 - Thảo
 app.use('/api/notifications', require('./routes/notificationRoutes')); // TV6 - Thảo
 

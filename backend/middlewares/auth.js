@@ -52,6 +52,13 @@ const verifyToken = async (req, res, next) => {
     }
 };
 
+// Xác thực "không bắt buộc": có token hợp lệ -> gắn req.user, không có / sai -> vẫn cho qua như khách.
+// Dùng cho route công khai nhưng muốn biết ai đang xem (vd: TV6 - danh sách đánh giá trả thêm myReview).
+const optionalAuth = (req, res, next) => {
+    if (!getTokenFromRequest(req)) return next();
+    verifyToken(req, res, () => next());
+};
+
 // NFR03 - Phân quyền theo role (vd: authorize('buyer')) - dùng khi hệ thống có thêm seller/admin
 const authorize = (...roles) => (req, res, next) => {
     if (!req.user || !roles.includes(req.user.role)) {
@@ -60,4 +67,4 @@ const authorize = (...roles) => (req, res, next) => {
     next();
 };
 
-module.exports = { verifyToken, authorize };
+module.exports = { verifyToken, optionalAuth, authorize };

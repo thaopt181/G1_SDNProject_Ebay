@@ -98,7 +98,17 @@ export default function OrderDetailPage() {
                                             {formatPrice(i.unitPrice)} × {i.quantity}
                                         </div>
                                     </div>
-                                    <strong>{formatPrice(i.unitPrice * i.quantity)}</strong>
+                                    <div className="text-end">
+                                        <strong>{formatPrice(i.unitPrice * i.quantity)}</strong>
+                                        {/* TV6 - FR38: đơn đã hoàn thành -> cho phép đánh giá sản phẩm */}
+                                        {order.status === 'completed' && (
+                                            <div>
+                                                <Link to={`/products/${i.productId}#reviews`} className="btn btn-sm btn-outline-warning mt-1">
+                                                    ★ Đánh giá
+                                                </Link>
+                                            </div>
+                                        )}
+                                    </div>
                                 </ListGroup.Item>
                             ))}
                         </ListGroup>

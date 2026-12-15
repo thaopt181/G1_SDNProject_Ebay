@@ -1,6 +1,7 @@
 /**
  * THÀNH VIÊN 2 - HÀ | FR14 - Trang chi tiết sản phẩm: ảnh, tên, giá, mô tả, tồn kho, người bán
  * TV3 (Minh) - FR16: chọn số lượng + thêm vào giỏ hàng / mua ngay
+ * TV6 (Thảo) - FR15/FR41: khu vực đánh giá (ReviewSection)
  */
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
@@ -10,6 +11,7 @@ import { useCart } from '../../context/CartContext';
 import Loading from '../../components/Loading';
 import StarRating from '../../components/StarRating';
 import QuantityInput from '../../components/QuantityInput';
+import ReviewSection from '../../components/ReviewSection';
 import { formatDate, formatPrice, imageUrl } from '../../utils/format';
 
 export default function ProductDetailPage() {
@@ -144,6 +146,9 @@ export default function ProductDetailPage() {
                     </p>
                 </Card.Body>
             </Card>
+
+            {/* ===== TV6: đánh giá - gửi đánh giá xong thì tải lại điểm trung bình ===== */}
+            <ReviewSection productId={product._id} onChanged={() => productApi.getById(id).then((res) => setProduct(res.data))} />
         </>
     );
 }

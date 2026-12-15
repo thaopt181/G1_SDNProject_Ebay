@@ -25,6 +25,11 @@ import AddressPage from './pages/address/AddressPage';
 import CheckoutPage from './pages/checkout/CheckoutPage';
 import PaypalMockPage from './pages/checkout/PaypalMockPage';
 import OrderSuccessPage from './pages/checkout/OrderSuccessPage';
+// TV5 - Bình
+import OrderHistoryPage from './pages/orders/OrderHistoryPage';
+import OrderDetailPage from './pages/orders/OrderDetailPage';
+import ReturnListPage from './pages/returns/ReturnListPage';
+import ReturnDetailPage from './pages/returns/ReturnDetailPage';
 // TV6 - Thảo
 import NotificationPage from './pages/notifications/NotificationPage';
 
@@ -51,6 +56,10 @@ export default function App() {
                             <Route path="/checkout" element={<CheckoutPage />} />
                             <Route path="/paypal/checkout/:paymentId" element={<PaypalMockPage />} />
                             <Route path="/order-success/:id" element={<OrderSuccessPage />} />
+                            <Route path="/orders" element={<OrderHistoryPage />} />
+                            <Route path="/orders/:id" element={<OrderDetailPage />} />
+                            <Route path="/returns" element={<ReturnListPage />} />
+                            <Route path="/returns/:id" element={<ReturnDetailPage />} />
                             <Route path="/notifications" element={<NotificationPage />} />
                         </Route>
 

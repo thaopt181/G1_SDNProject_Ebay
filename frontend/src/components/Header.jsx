@@ -105,6 +105,14 @@ export default function Header() {
                                     Địa chỉ giao hàng
                                 </NavDropdown.Item>
                                 <NavDropdown.Divider />
+                                {/* TV5 - Bình */}
+                                <NavDropdown.Item as={NavLink} to="/orders">
+                                    Đơn hàng của tôi
+                                </NavDropdown.Item>
+                                <NavDropdown.Item as={NavLink} to="/returns">
+                                    Yêu cầu hoàn trả
+                                </NavDropdown.Item>
+                                <NavDropdown.Divider />
                                 <NavDropdown.Item onClick={onLogout}>Đăng xuất</NavDropdown.Item>
                             </NavDropdown>
                         ) : (

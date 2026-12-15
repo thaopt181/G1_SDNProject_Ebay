@@ -57,6 +57,8 @@ app.get('/api/health', (req, res) => {
 // ===== 6. Routes của từng thành viên =====
 app.use('/api/auth', require('./routes/authRoutes')); // TV1 - Cường
 app.use('/api/users', require('./routes/userRoutes')); // TV1 - Cường
+app.use('/api/products', require('./routes/productRoutes')); // TV2 - Hà (+ reviews của TV6)
+app.use('/api/categories', require('./routes/categoryRoutes')); // TV2 - Hà
 
 // ===== 7. Production: phục vụ luôn bản build React (frontend/dist) =====
 const clientDist = path.join(__dirname, '..', 'frontend', 'dist');
